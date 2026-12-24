@@ -554,7 +554,10 @@ body.res-on #app:not(.resbk) .rpMarks summary{min-height:calc(46*var(--r));paddi
 body.res-on #app:not(.resbk) .rpActions{position:sticky;bottom:calc(-8*var(--r));padding-bottom:4px;z-index:2;display:flex;flex-direction:row;gap:calc(10*var(--r));background:#fff}
 body.res-on #app:not(.resbk) .rpActions button{flex:1 1 0;width:auto;min-width:0;height:auto;min-height:calc(56*var(--r));margin:0 0 4px;padding:4px;border:2px solid #0002;border-radius:calc(16*var(--r));background:#fff;color:var(--D);box-shadow:0 3px 0 #0001;font-weight:800;font-size:calc(19*var(--r))}
 body.res-on #app:not(.resbk) .rpActions button:last-child{background:var(--A);border-color:var(--A);color:#fff;box-shadow:0 3px 0 var(--D)}
-body.res-on #app:not(.resbk) .rpBack{align-self:center;min-height:44px;padding:0 18px;border:0;background:none;box-shadow:none;color:var(--A);font-weight:800;font-size:calc(16.500*var(--r))}
+/* 돌아가기 버튼: 아래 한 줄을 다 쓰고, 낮은 화면에서는 옆에 나란히 */
+body.res-on #app:not(.resbk) .rpActions{flex-wrap:wrap;row-gap:calc(4*var(--r))}
+body.res-on #app:not(.resbk) .rpActions .rpBack{flex:1 0 100%;order:3;min-height:max(46px,calc(50*var(--r)));border-color:var(--A);font-size:calc(18*var(--r));word-break:keep-all}
+@media(max-height:500px){body.res-on #app:not(.resbk) .rpActions .rpBack{flex:1.3 1 0;order:0}}
 body.res-on #app:not(.resbk) .saybtn{position:absolute;right:calc(14*var(--r));top:calc(14*var(--r));width:calc(48*var(--r));height:calc(48*var(--r));z-index:1}
 @media(max-width:480px){body.res-on #app:not(.resbk) .resultPlus{padding:14px 14px 4px;border-radius:24px}body.res-on #app:not(.resbk) .nzwl{flex-wrap:nowrap;gap:6px;padding:0 10px;font-size:14px}body.res-on #app:not(.resbk) .rpActions button{font-size:17px}}
 @media(max-height:500px){body.res-on #app:not(.resbk) .rpHero{flex-direction:row;gap:18px}body.res-on #app:not(.resbk) .rpSpeech{text-align:left}body.res-on #app:not(.resbk) .rpScore{justify-content:flex-start}body.res-on #app:not(.resbk) .resultPlus{padding-block:10px 2px;gap:7px}}
@@ -701,7 +704,7 @@ html body .st-d svg{width:100%!important;max-height:calc(170*var(--s))!important
 <body><div id="app"></div>
 <script>
 'use strict';
-const VERSION='v26.12.24.09.17', KEY='music.v2', OLD='music.v1'; // v1(한 사람)은 지우지 않고 v2의 첫 사람으로 옮겨요
+const VERSION='v26.12.24.13.36', KEY='music.v2', OLD='music.v1'; // v1(한 사람)은 지우지 않고 v2의 첫 사람으로 옮겨요
 const AVS=["tiger","rabbit","bear","cat","dog","mouse","ox","dragon","snake","horse","sheep","monkey","chicken","pig","frog","dino","penguin","turtle"], AVN=["호리","토리","고미","나비","뭉치","찍이","무리","미르","롱이","달리","몽이","숭이","꼬꼬","꿀이","구리","디노","빙이","꾸비"], AV_NEED=[0,0,10,20,30,...Array(13).fill(0)];
 /* ---------- 내 캐릭터: 배경색·소품·칭호 (SERIES 10) ---------- */
 const BGS=[['#FFE7A3','노랑'],['#FFE0C7','살구'],['#FAD4DA','분홍'],['#E5DAF7','보라'],['#CFE3FA','하늘'],['#D4EFD9','연두'],['#ffdda6','해돋이'],['#373661','별밤'],['#ffe5ec','벚꽃길'],['#7656ab','공연장'],['#a2e6ff','바다'],['#d7f0bd','숲속']];
@@ -1829,8 +1832,7 @@ function giftResult(sym){
  <p>${QN}문제 중 <b>${r.ok}개</b>를 ${sym?'':'한 번에 '}맞혔어.</p><div class="rpScore">${STAR(true).repeat(r.stars)}${STAR(false).repeat(3-r.stars)} <b>별 ${r.stars}개</b><span>${goal}</span></div></div></div>
  <div class="rpCoach">${n?`<div class="rpListen">${lines}</div><div><b>${r.practiced?'다시 연습했어!':sym?'기호를 다시 살펴볼까?':'음표를 눌러 들어 볼까?'}</b><small>${n}문제만 따로 연습할 수 있어.</small></div>`:`<b>${can?'다음 단계에 도전해 볼까?':'이번엔 다른 놀이도 해 볼까?'}</b>`}</div>
  <details class="rpMarks"><summary>문제별 기록　·　${sym?'다시 풀 문제':'다시 맞힌 문제'} ${n}개</summary><div>${r.items.map((x,i)=>`<span class="${x.ok?'':'retry'}"><small>${i+1}번</small>${esc(resultLabel(x))}<small>${x.ok?'정답':'다시'}</small></span>`).join('')}</div></details>
- ${wallet()}${giftRow(r.gifts||[])}<div class="rpActions">${n?`<button data-act="practiceMiss">${r.practiced?'다시 연습하기':n+'문제 연습하기'}</button>`:`<button data-back data-act="${sym?'shome':'map'}">${sym?'갈래':'단계'} 고르기</button>`}${primary}</div>
- ${n?`<button class="rpBack" data-back data-act="${sym?'shome':'map'}">${sym?'갈래':'단계'} 고르기</button>`:''}</section>`
+ ${wallet()}${giftRow(r.gifts||[])}<div class="rpActions"><button class="rpBack" data-back data-act="${sym?'shome':'map'}">‹ ${sym?'갈래':'단계'} 고르기로 돌아가기</button>${n?`<button data-act="practiceMiss">${r.practiced?'다시 연습하기':n+'문제 연습하기'}</button>`:''}${primary}</div></section>`
 }
 function practiceMiss(){
  V.review={items:V.res.items.filter(x=>!x.ok),i:0,lock:false};V.mode='review';render();app.querySelector('.main').scrollTop=0
