@@ -1,0 +1,8 @@
+음악이랑 놀자 — 사용한 자료
+- 악보 기호 글꼴: Bravura, Steinberg Media Technologies GmbH, SIL Open Font License 1.1 (BRAVURA-OFL.txt)
+- 피아노 소리: Salamander Grand Piano V3, Alexander Holm, Creative Commons Attribution 3.0 (https://creativecommons.org/licenses/by/3.0/)
+  Tone.js audio 저장소의 mp3를 3초로 자르고 OGG로 다시 저장했어요.
+- 바이올린 소리: Versilian Studios Chamber Orchestra 2 Community Edition (Solo Violin, Arco Vib), CC0 1.0
+  3초로 자르고 OGG로 다시 저장했어요.
+- 클라리넷·트럼펫 소리: VSCO 2 Community Edition (Clarinet susLong v2, Trumpet sus v1), CC0 1.0
+  파일 이름보다 한 옥타브 높은 실제 음 높이로 이름을 고쳤고, 3초로 자르고 소리 크기를 맞춰 OGG로 저장했어요.
