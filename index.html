@@ -735,7 +735,7 @@ body.less .fn.hit{animation:none;opacity:0}body.less .fj.on{animation:none;opaci
 <body><div id="app"></div>
 <script>
 'use strict';
-const VERSION='v26.12.25.21.02', KEY='music.v2', OLD='music.v1'; // v1(한 사람)은 지우지 않고 v2의 첫 사람으로 옮겨요
+const VERSION='v26.12.25.22.02', KEY='music.v2', OLD='music.v1'; // v1(한 사람)은 지우지 않고 v2의 첫 사람으로 옮겨요
 const AVS=["tiger","rabbit","bear","cat","dog","mouse","ox","dragon","snake","horse","sheep","monkey","chicken","pig","frog","dino","penguin","turtle"], AVN=["호리","토리","고미","나비","뭉치","찍이","무리","미르","롱이","달리","몽이","숭이","꼬꼬","꿀이","구리","디노","빙이","꾸비"], AV_NEED=[0,0,10,20,30,...Array(13).fill(0)];
 /* ---------- 내 캐릭터: 배경색·소품·칭호 (SERIES 10) ---------- */
 const BGS=[['#FFE7A3','노랑'],['#FFE0C7','살구'],['#FAD4DA','분홍'],['#E5DAF7','보라'],['#CFE3FA','하늘'],['#D4EFD9','연두'],['#ffdda6','해돋이'],['#373661','별밤'],['#ffe5ec','벚꽃길'],['#7656ab','공연장'],['#a2e6ff','바다'],['#d7f0bd','숲속']];
@@ -2650,7 +2650,7 @@ document.addEventListener('click',e=>{
     S[k]=(k==='rate'||k==='tspd')?+v:k==='tlMode'?v:v==='true';
     if(k==='rate')giveStars(0);if(!S.sound||!S.celebrate||!S.taps)stopFX();if(!S.voice||!S.sound)window.speechSynthesis?.cancel();save();render();if(k==='vhigh')say(VOICE_TEST,true);return}
   switch(t.dataset.act){
-    case'ed-next':{const e=document.getElementById('namein');S.name=e.value.trim().slice(0,8);if(!S.name){toast('이름을 써 주세요');e.focus();return}e.blur();V.stStep=2;render();break}
+    case'ed-next':{const e=document.getElementById('namein');S.name=e.value.trim().slice(0,8);if(!S.name){notice('이름을 써 주세요','친구가 이름을 불러 줄 거예요.');e.focus();return}e.blur();V.stStep=2;render();break}
     case'ed-prev':V.stStep=1;render();break;
     case'ed-lv':V.stLv=+t.dataset.sn;stKeep(render);break;
     case'ed-save':if(V.pickAv!=null)S.char=V.pickAv;S.open=V.stLv||1;S.made=true;V.pickAv=null;V.stStep=1;V.stLv=1;save();render();break;
