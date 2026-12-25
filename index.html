@@ -704,7 +704,7 @@ html body .st-d svg{width:100%!important;max-height:calc(170*var(--s))!important
 <body><div id="app"></div>
 <script>
 'use strict';
-const VERSION='v26.12.24.15.10', KEY='music.v2', OLD='music.v1'; // v1(한 사람)은 지우지 않고 v2의 첫 사람으로 옮겨요
+const VERSION='v26.12.25.16.25', KEY='music.v2', OLD='music.v1'; // v1(한 사람)은 지우지 않고 v2의 첫 사람으로 옮겨요
 const AVS=["tiger","rabbit","bear","cat","dog","mouse","ox","dragon","snake","horse","sheep","monkey","chicken","pig","frog","dino","penguin","turtle"], AVN=["호리","토리","고미","나비","뭉치","찍이","무리","미르","롱이","달리","몽이","숭이","꼬꼬","꿀이","구리","디노","빙이","꾸비"], AV_NEED=[0,0,10,20,30,...Array(13).fill(0)];
 /* ---------- 내 캐릭터: 배경색·소품·칭호 (SERIES 10) ---------- */
 const BGS=[['#FFE7A3','노랑'],['#FFE0C7','살구'],['#FAD4DA','분홍'],['#E5DAF7','보라'],['#CFE3FA','하늘'],['#D4EFD9','연두'],['#ffdda6','해돋이'],['#373661','별밤'],['#ffe5ec','벚꽃길'],['#7656ab','공연장'],['#a2e6ff','바다'],['#d7f0bd','숲속']];
@@ -2253,7 +2253,11 @@ function makeSymQ(cat){
   if(others.length<3)others.push(...pick(SY.filter(y=>y.cat!=='beat'&&y.cat!=='intv'),3-others.length,x));
   if(Math.random()<.7)return{q:'이 기호의 이름은?',pic:x,ans:x.name,ch:shuffle([x,...others].map(y=>y.name)),snd:x.snd};
   return{q:'이 이름에 맞는 기호는?',name:x.name,ans:x.id,chPic:shuffle([x,...others]),snd:x.snd}}
-function startSymQuiz(cat){V.items=[];V.scat=cat;V.mode='squiz';V.sq={cat,n:0,ok:0,marks:[],cur:makeSymQ(cat),lock:false};render()}
+// 한 판 안에서, 그리고 바로 앞 판과 같은 기호가 되도록 겹치지 않게. 기호가 적은 갈래는 다 나온 뒤에 다시 나와요
+function nextSymQ(z){if(z.cat==='beat'||z.cat==='intv')return makeSymQ(z.cat);const key=q=>q.name||q.pic.name;let q;
+  for(let i=0;i<90;i++){q=makeSymQ(z.cat);const k=key(q);if(!(i<30?[...z.seen,...z.old]:i<60?z.seen:z.seen.slice(-3)).includes(k))break}
+  z.seen.push(key(q));return q}
+function startSymQuiz(cat){V.items=[];V.scat=cat;V.mode='squiz';V.sq={cat,n:0,ok:0,marks:[],lock:false,seen:[],old:V.sq?.cat===cat?V.sq.seen:[]};V.sq.cur=nextSymQ(V.sq);render()}
 function symQuizView(z=V.sq,onlyBody=false){const c=z.cur,dots=Array.from({length:QN},(_,i)=>`<i class="${z.marks[i]||''}${i===z.n?' now':''}"></i>`).join('');
   return (onlyBody?'':`<div class="qtop"><button class="nzb" data-back data-act="shome">갈래 고르기</button><span class="q">${esc(c.q)}</span><span class="dots">${dots}</span></div>`)+'<div class="sq">'+
     (c.name?`<div class="qpic"><span class="qname">${esc(c.name)}</span></div><div class="chs">${c.chPic.map(y=>`<button data-sa="${y.id}">${symSVG(y)}</button>`).join('')}</div>`
@@ -2261,7 +2265,7 @@ function symQuizView(z=V.sq,onlyBody=false){const c=z.cur,dots=Array.from({lengt
 function symAnswer(b){const z=V.sq;if(z.lock)return;z.lock=true;const ok=b.dataset.sa===z.cur.ans;V.items.push({sym:true,c:z.cur,ok});
   b.classList.add(ok?'ok':'no');if(!ok)document.querySelector(`[data-sa="${CSS.escape(z.cur.ans)}"]`)?.classList.add('ok');
   respond(ok?1:4);z.marks[z.n]=ok?'ok':'no';const L=logDay();L.q++;if(ok){L.ok++;z.ok++;S.st.cur++;S.st.streak=Math.max(S.st.streak,S.st.cur)}else S.st.cur=0;effect(ok?1:2);storeProgress()
-  setTimeout(()=>{if(V.mode!=='squiz'||V.sq!==z||V.tab!=='play')return;z.n++;if(z.n>=QN)symFinish();else{z.cur=makeSymQ(z.cat);z.lock=false;render()}},ok?700:1400)}
+  setTimeout(()=>{if(V.mode!=='squiz'||V.sq!==z||V.tab!=='play')return;z.n++;if(z.n>=QN)symFinish();else{z.cur=nextSymQ(z);z.lock=false;render()}},ok?700:1400)}
 function symFinish(){const z=V.sq,r={ok:z.ok,stars:1+(z.ok>=8)+(z.ok===QN)};S.st.symq++;S.st.rounds++;if(z.ok===QN)S.st.perfect++;
   S.sym.best[z.cat]=Math.max(S.sym.best[z.cat]|0,z.ok);awardResult(r,'sres')}
 function symResView(){return giftResult(true)}
