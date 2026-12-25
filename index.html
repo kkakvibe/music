@@ -371,6 +371,26 @@ body.less *,body.less *:before,body.less *:after{animation:none!important;transi
 
 .rows{width:100%;height:100%;display:flex;flex-direction:column;gap:calc(6*var(--u))}.rows svg{flex:1;min-height:0;width:100%}
 .spds{align-items:center;justify-content:center}.spds b{font-size:calc(17*var(--u));color:var(--sub)}
+
+/* 출처와 사용 조건 화면: 아홉 앱이 같은 것을 써요 (tools/credit) */
+.crv,.crb{--c:#6B4FA0;--d:#4a3478;--p:#EFE9F6;--crc:#6B4FA0;--crd:#4a3478}
+.crv{position:fixed;left:0;right:0;z-index:40;overflow:auto;overscroll-behavior:contain;background:#FBFAF6;color:#26303a;line-height:1.5;word-break:keep-all}
+.crv *{box-sizing:border-box;font-family:inherit}
+.crw{display:flex;flex-direction:column;gap:14px;max-width:1180px;margin:0 auto;padding:16px 20px 28px}
+.crh{display:flex;align-items:center;gap:16px}.crh h2{margin:0;font-size:25px;line-height:1.25;letter-spacing:-.03em;outline:none}.crh span{margin-left:auto;font-size:15px;color:#5d6671}
+.crh button{font-weight:800;font-size:17px;line-height:1.2;border:2px solid var(--c);color:var(--d);background:#fff;border-radius:99px;padding:11px 18px 11px 14px;min-height:44px;white-space:nowrap}
+.crt{display:flex;gap:8px}.crt button{flex:1;text-align:center;background:#fff;color:#26303a;border:2px solid #d9dfe5;border-radius:14px;padding:11px 4px;min-height:46px;font-size:17px;font-weight:800;line-height:1.2}.crt .on{background:var(--c);border-color:var(--c);color:#fff}
+.crl{background:#fff;border:2px solid #dfe4e8;border-radius:20px;padding:4px 20px}
+.crr{display:grid;grid-template-columns:210px 1fr auto;gap:4px 18px;align-items:center;padding:13px 0;border-top:1px solid #e8ecef}.crr:first-child{border:0}
+.crr b{font-size:18px;line-height:1.4}.crr p{margin:0;font-size:16px;line-height:1.5;color:#46515c;overflow-wrap:anywhere}.crr p b{color:#26303a}
+.crr em,.crr button{font-style:normal;font-weight:800;font-size:14.5px;line-height:1.25;color:var(--d);background:var(--p);border:0;border-radius:9px;padding:7px 11px;white-space:nowrap;justify-self:end}.crr button{min-height:44px;padding:7px 15px}
+.crr a{color:var(--d);font-weight:800;white-space:nowrap;padding:6px 2px;text-underline-offset:3px}
+.crr.im{grid-template-columns:74px 1fr auto}.crr img{width:74px;height:56px;object-fit:cover;border-radius:10px;background:#eef1f4}
+.crn{margin:0;font-size:15px;line-height:1.55;color:#5d6671}
+.crx{margin:0;background:#fff;border:2px solid #dfe4e8;border-radius:20px;padding:18px 22px;font-size:15px;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;user-select:text;-webkit-user-select:text}
+.crb{font-family:inherit;font-weight:800;font-size:16px;line-height:1.2;border:2px solid var(--crc,#5b6470);background:#fff;color:var(--crd,#26303a);border-radius:14px;padding:12px 18px;min-height:46px;margin-left:auto;white-space:nowrap}
+@media(max-width:600px){.crw{padding:12px 12px 20px;gap:10px}.crh{gap:10px}.crh button{font-size:15px;padding:10px 14px 10px 11px}.crh h2{font-size:20px}.crh span{display:none}.crt{gap:5px}.crt button{font-size:14px;padding:10px 0;border-radius:12px;letter-spacing:-.03em}.crl{padding:2px 14px}.crr{grid-template-columns:1fr;padding:11px 0}.crr p{font-size:14.5px}.crr b{font-size:16px}.crr em,.crr button{font-size:12.5px;padding:4px 8px;justify-self:start}.crr button{padding:4px 14px}.crr.tx{grid-template-columns:1fr auto}.crr.tx button{grid-area:1/2/3/3}.crr.im{grid-template-columns:62px 1fr}.crr.im img{width:62px;height:50px;grid-row:1/3}.crr.im em{grid-column:2}.crx{font-size:13.5px;padding:14px}}
+/* 출처 끝 */
 </style><style>
 /* B — tablet home */
 html body nav.stab{grid-template-columns:repeat(5,minmax(0,1fr))}
@@ -735,7 +755,7 @@ body.less .fn.hit{animation:none;opacity:0}body.less .fj.on{animation:none;opaci
 <body><div id="app"></div>
 <script>
 'use strict';
-const VERSION='v26.12.25.22.02', KEY='music.v2', OLD='music.v1'; // v1(한 사람)은 지우지 않고 v2의 첫 사람으로 옮겨요
+const VERSION='v26.12.25.22.24', KEY='music.v2', OLD='music.v1'; // v1(한 사람)은 지우지 않고 v2의 첫 사람으로 옮겨요
 const AVS=["tiger","rabbit","bear","cat","dog","mouse","ox","dragon","snake","horse","sheep","monkey","chicken","pig","frog","dino","penguin","turtle"], AVN=["호리","토리","고미","나비","뭉치","찍이","무리","미르","롱이","달리","몽이","숭이","꼬꼬","꿀이","구리","디노","빙이","꾸비"], AV_NEED=[0,0,10,20,30,...Array(13).fill(0)];
 /* ---------- 내 캐릭터: 배경색·소품·칭호 (SERIES 10) ---------- */
 const BGS=[['#FFE7A3','노랑'],['#FFE0C7','살구'],['#FAD4DA','분홍'],['#E5DAF7','보라'],['#CFE3FA','하늘'],['#D4EFD9','연두'],['#ffdda6','해돋이'],['#373661','별밤'],['#ffe5ec','벚꽃길'],['#7656ab','공연장'],['#a2e6ff','바다'],['#d7f0bd','숲속']];
@@ -2491,7 +2511,7 @@ function settingsView(){
     sec('음악 설정',row('단계',seg('all',[false,true],['차례대로','모든 단계 열기']))+
       row('건반에 도레미 글자',seg('labels',[true,false],['보이기','숨기기']))+
       row('소리 늦음 맞추기',`<div class="seg"><button data-act="lag">${LAG?'다시 재기':'재기'}</button>${LAG?'<button data-act="lag0">0으로</button>':''}</div>`,`박자 맞춰와 리듬 치기 채점에 써요. ${LAG?`지금 ${(LAG/1000).toFixed(2)}초`:'잘 쳤는데 틀렸다고 나올 때 재 보세요'} · 이 기기에만 저장돼요`))+
-    sec('앱 정보',row('버전',`<b>${VERSION} · 제작 KKAKVIBE</b>`)+row('화면 크기',`<b>${innerWidth} × ${innerHeight}</b>`)+row('기록이 있는 곳','','이 기기 안에만 저장돼요')+row('출처','','악보 기호 글꼴: Bravura (Steinberg, SIL OFL 1.1) · 피아노 소리: Salamander Grand Piano (Alexander Holm, CC BY 3.0) · 바이올린·클라리넷·트럼펫·플루트·오보에·첼로·호른·트롬본·하프·팀파니 소리: VSCO 2 Community Edition (Versilian Studios, CC0)<br>우리 악기 소리: 국립국악원 〈국악기 디지털 음원〉 (공공누리 제1유형, 자르고 다듬음)'))+'</section></div>'}
+    sec('앱 정보',row('버전',`<b>${VERSION} · 제작 KKAKVIBE</b>`)+row('화면 크기',`<b>${innerWidth} × ${innerHeight}</b>`)+row('기록이 있는 곳','','이 기기 안에만 저장돼요')+row('출처','<button class="crb" data-cr>출처와 사용 조건 ›</button>','악보 글꼴과 악기 소리'))+'</section></div>'}
 
 /* ---------- 기호 공부 ---------- */
 const catItems=c=>SY.filter(x=>x.cat===c);
@@ -2720,7 +2740,40 @@ if(window.CloseWatcher){
   addEventListener('click',nzArm,true);
   addEventListener('popstate',()=>{nzArm();goBack()});
 }
-function goBack(){
+/* ---------- 출처와 사용 조건 화면: 아홉 앱이 같은 것을 써요 (tools/credit) ----------
+   줄 = [이름, 만든 곳, 조건, 원본 주소, 그림]. 사용 조건 글은 licenses/ 에 있고 인터넷 없이도 열려요 */
+const CR = (() => {
+  let v = null, tab = 0, txt = null, from = null;
+  const h = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+  const seen = e => { const r = e && e.getBoundingClientRect(); return r && r.height ? r : null; };
+  const place = () => { // 머리줄과 아래 탭 사이에 놓아요
+    const a = seen(document.querySelector('header.sh,header.top')), b = seen(document.querySelector('nav.stab,nav.tabbar,nav.tabs'));
+    v.style.top = Math.max(0, a ? a.bottom : 0) + 'px'; v.style.bottom = (b && b.top > innerHeight / 2 ? Math.max(0, innerHeight - b.top) : 0) + 'px';
+  };
+  const row = ([n, who, lic, url, img]) => { const w = h(who) + (url ? ` <a href="${h(url)}" target="_blank" rel="noopener">원본 ›</a>` : '');
+    return img ? `<div class="crr im"><img src="${h(img)}" alt="" loading="lazy" draggable="false"><p><b>${h(n)}</b><br>${w}</p><em>${h(lic)}</em></div>` : `<div class="crr"><b>${h(n)}</b><p>${w}</p>${lic ? `<em>${h(lic)}</em>` : '<i></i>'}</div>`; };
+  const draw = () => {
+    const T = CREDIT.tabs, [name, rows, note] = T[tab];
+    v.innerHTML = `<div class="crw"><div class="crh"><button type="button" data-crb>‹ ${txt ? '사용 조건 글' : '앱 정보'}</button><h2 tabindex="-1">${txt ? h(txt[0]) : '출처와 사용 조건'}</h2><span>${h(CREDIT.app)}</span></div>`
+      + (txt ? `<pre class="crx">${h(txt[1])}</pre>` : (T.length > 1 ? `<div class="crt">${T.map((t, i) => `<button type="button" class="${i === tab ? 'on' : ''}" aria-pressed="${i === tab}" data-crt="${i}">${h(t[0])}</button>`).join('')}</div>` : '')
+      + `<div class="crl">${name === '사용 조건 글' ? rows.map(([n, who], i) => `<div class="crr tx"><b>${h(n)}</b><p>${h(who)}</p><button type="button" data-crx="${i}">글 보기 ›</button></div>`).join('') : rows.map(row).join('')}</div>` + (note ? `<p class="crn">${h(note)}</p>` : '')) + '</div>';
+    v.scrollTop = 0; v.querySelector('h2').focus({ preventScroll: true });
+  };
+  const close = () => { if (!v) return; v.remove(); v = null; txt = null; document.removeEventListener('click', out, true); removeEventListener('resize', place); if (from && from.isConnected) from.focus(); };
+  const out = e => { if (!v.contains(e.target)) close(); }; // 머리줄이나 아래 탭을 누르면 닫혀요
+  const back = () => { if (!v) return false; if (txt) { txt = null; draw(); } else close(); return true; };
+  const open = b => { if (v) return; from = b; tab = 0; txt = null; v = document.createElement('div'); v.className = 'crv'; v.setAttribute('role', 'dialog'); v.setAttribute('aria-label', '출처와 사용 조건');
+    v.addEventListener('click', async e => { e.stopPropagation(); const t = e.target.closest('button'); if (!t) return; const d = t.dataset;
+      if ('crb' in d) back(); else if (d.crt) { tab = +d.crt; draw(); } else if (d.crx) { const [n, , f] = CREDIT.tabs[tab][1][d.crx]; let s;
+        try { const r = await fetch('licenses/' + f); if (!r.ok) throw 0; s = (await r.text()).replace(/\r/g, '').replace(/([^\n]{45,})\n(?=[^\s\-\d(*•=])/g, '$1 '); } catch (err) { s = '글을 불러오지 못했어요. 인터넷에 연결한 뒤 다시 눌러 주세요.'; }
+        if (v) { txt = [n, s]; draw(); } } });
+    document.body.append(v); place(); draw(); document.addEventListener('click', out, true); addEventListener('resize', place); };
+  document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('[data-cr]'); if (b) open(b); });
+  return { back };
+})();
+const CREDIT = {"app":"음악이랑 놀자!","tabs":[["자료와 소리",[["악보 기호 글꼴","Bravura · © Steinberg Media Technologies GmbH","OFL 1.1","https://github.com/steinbergmedia/bravura"],["피아노 소리","Salamander Grand Piano V3 · Alexander Holm · 3초로 자르고 다시 저장했어요","CC BY 3.0","https://archive.org/details/SalamanderGrandPianoV3"],["서양 악기 소리","VSCO 2 Community Edition · Versilian Studios · 바이올린, 클라리넷, 트럼펫, 플루트, 오보에, 첼로, 호른, 트롬본, 하프, 팀파니","CC0","https://github.com/sgossner/VSCO-2-CE"],["우리 악기 소리","국립국악원 〈국악기 디지털 음원〉 · 자르고 음 높이와 크기를 다듬었어요","공공누리 제1유형","https://www.gugak.go.kr/digitaleum/front/monotone/list.do"],["클래식 가락","비창 3악장과 엘리제를 위하여는 Mutopia Project 악보를 보고 줄여 편곡했어요","CC0","https://www.mutopiaproject.org/"],["동요와 그 밖의 가락","저작권 보호 기간이 지난 옛 가락을 새로 편곡했어요","직접 만듦"],["북, 베이스, 똑딱 소리","앱이 스스로 만드는 소리예요","직접 만듦"],["문제와 설명","새로 썼어요","직접 만듦"],["캐릭터, 앱 아이콘, 효과음","인공지능 도구로 만든 그림과 소리의 사용 조건을 확인하고 있어요","확인 중"]],"이 앱은 국립국악원의 공식 제품이 아니에요."],["사용 조건 글",[["OFL 1.1","Bravura 악보 글꼴","ofl-bravura.txt"],["CC BY 3.0","Salamander 피아노 소리","cc-by-3.0.txt"],["CC0 1.0","VSCO 2 악기 소리, Mutopia 악보","cc0-1.0.txt"],["공공누리 제1유형","국립국악원 우리 악기 소리","kogl-1.txt"]],"만든 곳이 쓴 글이라 거의 영어예요. 인터넷 없이도 볼 수 있어요."]]};
+/* 출처 화면 끝 */
+function goBack(){ if (CR.back()) return;
   if(document.querySelector('.splash'))return;
   const o=[...document.querySelectorAll('.ov')].pop();
   if(o){if(o.classList.contains('rest'))return;const r=o.shadowRoot;(r?r.querySelector('#next'):o.querySelector('[data-n],[data-x],[data-ok="0"],[data-closefriend],.giftOK,.bts button'))?.click();return}
