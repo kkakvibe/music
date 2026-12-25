@@ -13,3 +13,5 @@
   https://www.gugak.go.kr/digitaleum/front/monotone/list.do
   음 높이와 크기를 다듬은 공개 자료(MONUN, https://github.com/studiomonun/monun)에서 골라 짧게 자르고 OGG로 저장했어요.
   이 앱은 국립국악원의 공식 제품이 아니에요.
+- 클래식 가락: 비창 3악장과 엘리제를 위하여는 Mutopia Project의 CC0 악보를 보고 조와 길이를 줄여 새로 편곡했어요.
+  터키 행진곡(모차르트)과 캉캉(오펜바흐)도 원곡 가락을 줄여 편곡했어요. 북과 베이스 반주는 앱에서 만든 소리예요.
