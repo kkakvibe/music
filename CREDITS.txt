@@ -6,3 +6,10 @@
   3초로 자르고 OGG로 다시 저장했어요.
 - 클라리넷·트럼펫 소리: VSCO 2 Community Edition (Clarinet susLong v2, Trumpet sus v1), CC0 1.0
   파일 이름보다 한 옥타브 높은 실제 음 높이로 이름을 고쳤고, 3초로 자르고 소리 크기를 맞춰 OGG로 저장했어요.
+- 플루트·오보에·첼로·호른·트롬본·하프·팀파니 소리: VSCO 2 Community Edition, CC0 1.0
+  실제 음 높이를 재서 이름을 고치고, 짧게 잘라 소리 크기를 맞춰 OGG로 저장했어요.
+- 우리 악기 소리(정악대금·산조가야금·정악거문고·해금·정악아쟁·향피리·단소·태평소·양금·장구):
+  국립국악원 <국악기 디지털 음원> 단음, 공공누리 제1유형(출처표시)
+  https://www.gugak.go.kr/digitaleum/front/monotone/list.do
+  음 높이와 크기를 다듬은 공개 자료(MONUN, https://github.com/studiomonun/monun)에서 골라 짧게 자르고 OGG로 저장했어요.
+  이 앱은 국립국악원의 공식 제품이 아니에요.
