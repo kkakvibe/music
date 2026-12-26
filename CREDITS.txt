@@ -15,3 +15,55 @@
   이 앱은 국립국악원의 공식 제품이 아니에요.
 - 클래식 가락: 비창 3악장과 엘리제를 위하여는 Mutopia Project의 CC0 악보를 보고 조와 길이를 줄여 새로 편곡했어요.
   터키 행진곡(모차르트)과 캉캉(오펜바흐)도 원곡 가락을 줄여 편곡했어요. 북과 베이스 반주는 앱에서 만든 소리예요.
+- 명곡 녹음 34곡 (위키미디어 공용): 한 부분을 잘라 이어 붙이고 모노로 바꾸고 크기를 고르게 했어요. 고친 녹음도 처음과 같은 조건을 따라요.
+  봄 — 존 해리슨(바이올린)과 위치타 주립대 실내악단 — CC BY-SA 4.0 — File:Vivaldi - Four Seasons 1 Spring mvt 1 Allegro - John Harrison violin.oga
+  겨울 — 미국 공군 군악대 현악 합주단 — 퍼블릭 도메인 — File:Vivaldi - Four Seasons 4 Winter Air Force Strings - United States Air Force Band.mp3
+  G선상의 아리아 — 미국 공군 군악대 현악 합주단 — 퍼블릭 도메인 — File:Air - Air Force Strings - United States Air Force Band.mp3
+  첼로 모음곡 1번 — 크리스(위키미디어 이용자 Fopseh) — CC0 — File:Bach Cello Suite 1 Prelude (BWV 1007) Played by Chris.ogg
+  토카타와 푸가 — 아슈타르 무아라(파이프 오르간) — 퍼블릭 도메인 — File:Toccata et Fugue BWV565.ogg
+  작은별 변주곡 — 안드리 본다렌코(피아노) — CC BY-SA 4.0 — File:Mozart Ah vous dirai-je, Maman.ogg
+  피가로의 결혼 서곡 — 무소펜 교향악단 — 퍼블릭 도메인 — File:Mozart - Le nozze di Figaro, K492 - Overture (Musopen Symphony).flac
+  아이네 클라이네 나흐트무지크 — 어드벤트 실내 관현악단 — CC BY-SA 2.0 — File:Mozart - Eine kleine Nachtmusik - 1. Allegro.ogg
+  영웅 교향곡 — 무소펜 교향악단 — 퍼블릭 도메인 — File:Beethoven - Symphony No. 3 in E flat major, Op. 55 'Eroica' - I. Allegro con brio (Musopen Symphony).flac
+  에그몬트 서곡 — 무소펜 교향악단 — 퍼블릭 도메인 — File:Beethoven - Egmont Overture, Op. 84 (Musopen Symphony).flac
+  윌리엄 텔 서곡 — 미국 해병대 군악대, 티머시 폴리 지휘 — 퍼블릭 도메인 — File:Gioachino Rossini, William Tell Overture (military band version, 2000).ogg
+  강아지 왈츠 — 올가 구레비치(피아노) — 퍼블릭 도메인 — File:Chopin - Waltz No. 6 in D-flat major, Op. 64, No. 1 'Minute' (Olga Gurevich).flac
+  빗방울 전주곡 — eldüendesüarez(피아노) — CC BY-SA 4.0 — File:Chopin - Prelude in D-flat Op-28 No-15 (Raindrop) (Piano Performance by eldüendesüarez).wav
+  트로이메라이 — 무소펜에 실린 피아노 연주(연주자 이름은 적혀 있지 않음) — 퍼블릭 도메인 — File:Robert Schumann - scenes from childhood, op. 15 - vii. dreaming.ogg
+  핑갈의 동굴 — 무소펜 교향악단 — 퍼블릭 도메인 — File:Mendelssohn - Hebrides Overture, Op. 26 (Musopen Symphony).flac
+  달빛 — 라우렌스 후드하르트(피아노) — 퍼블릭 도메인 — File:Clair de lune (Claude Debussy) Suite bergamasque.ogg
+  헝가리 무곡 1번 — 미국 공군 군악대 현악 합주단 — 퍼블릭 도메인 — File:Hungarian Dance No. 1 - Strolling Strings - United States Air Force Band.mp3
+  헝가리 무곡 5번 — 풀다 교향악단, 지몬 신들러 지휘 — EFF 공개 오디오 라이선스 — File:Johannes Brahms - Ungarischer Tanz 5 g-moll.ogg
+  아름답고 푸른 도나우 — 미국 해병대 군악대 — 퍼블릭 도메인 — File:"An der schönen, blauen Donau" performed by the U.S. Marine Band.flac
+  카르멘 전주곡 — 무소펜에 실린 관현악 연주 — CC0 — File:Carmen - Prelude to Act 1.ogg
+  투우사의 노래 — 무소펜에 실린 오페라 녹음 — CC0 — File:Bizet - Carmen - Toreador Song (French, Musopen).ogg
+  백조 — 시애틀 청소년 교향악단, 빌렘 소콜 지휘 — CC BY-SA 2.0 — File:Camille Saint-Saëns - The Carnival of the Animals.ogg
+  코끼리 — 시애틀 청소년 교향악단, 빌렘 소콜 지휘 — CC BY-SA 2.0 — File:Camille Saint-Saëns - The Carnival of the Animals.ogg
+  러시아 춤 — 필립 밀먼 지휘 — CC BY 3.0 — File:Tchaikovsky - Nutcracker Suite - Russian Dance - Philip Milman - Lud and Schlatts Musical Emporium.wav
+  아침의 기분 — 무소펜 교향악단 — 퍼블릭 도메인 — File:Grieg - Peer Gynt Suite No. 1, Op. 46 - I. Morning Mood (Musopen Symphony).flac
+  산왕의 궁전에서 — 무소펜 교향악단 — 퍼블릭 도메인 — File:Grieg - Peer Gynt Suite No. 1, Op. 46 - IV. In the Hall of the Mountain King (Musopen Symphony).flac
+  왕벌의 비행 — 미국 공군 군악대 현악 합주단 — 퍼블릭 도메인 — File:Flight of the Bumblebee - Strolling Strings - United States Air Force Band.mp3
+  경기 아리랑 — 한국저작권위원회 공유마당 — CC BY 4.0 — File:Gyeonggi Arirang.wav
+  밀양 아리랑 — 한국저작권위원회 공유마당 — CC BY 4.0 — File:Miryang Arirang.wav
+  진도 아리랑 — 한국저작권위원회 공유마당 — CC BY 4.0 — File:Jindo Arirang.wav
+  강원도 아리랑 — 한국저작권위원회 공유마당 — CC BY 4.0 — File:Gangwondo Arirang.wav
+  강강술래 — 한국저작권위원회 공유마당 — CC BY 4.0 — File:Ganggangsullae.wav
+  군밤 타령 — 한국저작권위원회 공유마당 — CC BY 4.0 — File:Gunbam Taryeong.wav
+  도라지 타령 — 한국저작권위원회 공유마당 — CC BY 4.0 — File:Doraji Taryeong.wav
+- 음악가 초상 (위키미디어 공용, 퍼블릭 도메인): 크기를 줄였어요.
+  비발디 — 그린 사람 모름 — File:Vivaldi.jpg
+  바흐 — 엘리아스 고틀로프 하우스만 그림 — File:Johann Sebastian Bach.jpg
+  모차르트 — 바르바라 크라프트 그림 — File:Wolfgang-amadeus-mozart 1.jpg
+  베토벤 — 요제프 카를 슈틸러 그림 — File:Beethoven.jpg
+  로시니 — 빈첸초 카무치니 그림 — File:Rossini-portrait-0.jpg
+  쇼팽 — 루이오귀스트 비송 사진 — File:Frederic Chopin photo.jpeg
+  슈만 — 요제프 크리후버 그림 — File:Robert Schumann 1839.jpg
+  멘델스존 — 제임스 워런 차일드 그림 — File:Mendelssohn Bartholdy.jpg
+  브람스 — C. 브라슈 사진 — File:JohannesBrahms.jpg
+  요한 슈트라우스 — 프리츠 루크하르트 사진 — File:Johann Strauss II (3).jpg
+  비제 — 에티엔 카르자 사진 — File:Georges bizet.jpg
+  생상스 — 나다르 사진 — File:Saintsaens.jpg
+  차이콥스키 — 에밀 로이틀링거 사진 — File:Tchaikovsky by Reutlinger (cropped).jpg
+  그리그 — 엘리엇 앤드 프라이 사진 — File:Edvard Grieg (1888) by Elliot and Fry - 02.jpg
+  림스키코르사코프 — 찍은 사람 이름을 읽을 수 없음 — File:1905 Nikolai Rimsky-Korsakov (cropped).jpg
+  드뷔시 — 나다르 사진 — File:Claude Debussy ca 1908, foto av Félix Nadar.jpg
