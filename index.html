@@ -744,6 +744,16 @@ body.less .fn.hit{animation:none;opacity:0}body.less .fj.on{animation:none;opaci
 @media(orientation:landscape) and (min-width:760px){.rz .rzg{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.rz .rzr{grid-template-columns:minmax(0,42%) minmax(0,1fr) 42px}}
 /* 부모님 기록 화면 끝 */
 :root{--ra:var(--acc);--rs:#f1ecfa;--rb:#cfc1ea}
+/*<SCSS>*/
+.ov .box.hst{--px:var(--u);max-width:none;overflow:hidden;text-align:left;background:linear-gradient(#EFE8FB,#fff 30%);border:3px solid #D9CBF2;border-radius:calc(28*var(--px));width:min(calc(700*var(--px)),95%);max-height:94%;display:flex;flex-direction:column;gap:calc(12*var(--px));padding:calc(14*var(--px));box-sizing:border-box}
+.hss{overflow:auto;flex:1 1 auto;min-height:0;display:grid;gap:calc(12*var(--px));align-content:start}.hsh{display:flex;gap:calc(14*var(--px));align-items:center;text-align:left}.hsh i{flex:none;width:calc(120*var(--px));height:calc(120*var(--px));border-radius:calc(22*var(--px));background-size:cover}.ov .hst h2{margin:0;color:#6B4FA0;font-size:max(23px,calc(31*var(--px)));line-height:1.2}.hst small{color:#6d6380;font-weight:600;font-size:max(13px,calc(15*var(--px)));display:block;line-height:1.5}
+.hst details,.hst .thk{background:#FCFAFF;border:2px solid #D9CBF2;border-radius:calc(16*var(--px));padding:0 calc(15*var(--px));text-align:left}.hst summary,.hst h3{list-style:none;margin:0;font-size:max(18px,calc(21*var(--px)));font-weight:800;color:#6B4FA0;display:flex;align-items:center;justify-content:space-between;min-height:max(48px,calc(54*var(--px)))}.hst summary::-webkit-details-marker{display:none}.hst summary::after{content:'';width:.5em;height:.5em;border:solid;border-width:0 3px 3px 0;transform:rotate(45deg)}.hst [open] summary::after{transform:rotate(225deg)}
+.ov .box.hst p{margin:0 0 calc(10*var(--px));font-size:max(17px,calc(20*var(--px)));line-height:1.6;font-weight:500;word-break:keep-all;color:#33284a}.hst p span{display:block}.hst .lb{display:block;margin:0 0 calc(12*var(--px)) auto;background:#E9E0F8;border:0;border-radius:99px;min-height:44px;padding:0 18px;font:800 max(15px,calc(17*var(--px)))/1 inherit;font-family:inherit;color:#4b3778}.hst .thk{background:#FFF6D9;border-color:#F0DFA0}
+.hsb{display:flex;gap:calc(10*var(--px))}.hsb button{flex:1;min-height:max(48px,calc(54*var(--px)));border-radius:calc(18*var(--px));border:2.5px solid #D9CBF2;background:#fff;font:800 max(16px,calc(19*var(--px)))/1 inherit;font-family:inherit}.hsb .p{background:#6B4FA0;color:#fff;border-color:#6B4FA0}
+.hst .yr{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(9*var(--px))}.hst .yr button{border:2.5px solid #D9CBF2;background:#fff;border-radius:calc(18*var(--px));min-height:calc(72*var(--px));font-family:inherit;color:#33284a;display:grid;place-content:center;gap:4px}.hst .yr b{font-size:max(20px,calc(25*var(--px)));color:#6B4FA0}.hst .yr i{font-style:normal;font-weight:700;font-size:max(14px,calc(16*var(--px)))}.hst .yr .on{background:#6B4FA0;border-color:#6B4FA0;color:#fff}.hst .yr .on b{color:#fff}.hst .ycard{background:#FCFAFF;border:2px solid #D9CBF2;border-radius:calc(20*var(--px));padding:calc(16*var(--px));text-align:left}.hst .ycard h3{min-height:0;margin-bottom:calc(8*var(--px))}
+@media(orientation:landscape){.ov .box.hst{width:min(calc(1160*var(--px)),96%)}.hss{grid-template-columns:40fr 60fr}.hsh{flex-direction:column;align-items:flex-start}.hsh i{width:100%;height:calc(330*var(--px));background-position:50% 20%}}
+.hsq{display:grid;gap:calc(9*var(--px));align-content:start}.hsb button:disabled{opacity:.4}.hst dl{margin:0 0 calc(14*var(--px));display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;font-size:max(16px,calc(19*var(--px)));line-height:1.5}.hst dt{font-weight:800;color:#6B4FA0}.hst dd{margin:0;word-break:keep-all}.hsb{flex:none}.ov:not(.giftDialog) .box.hst:not(.dress)>.hss{flex:1 1 auto}@media(orientation:landscape) and (max-height:560px){.hsh i{height:120px;width:120px}}
+/*</SCSS>*/
 /*<HCSS>*/
 /*HEAR*/
 .lvs .lv p{word-break:keep-all}.hcd small u{text-decoration:none}
@@ -772,7 +782,7 @@ body.less .fn.hit{animation:none;opacity:0}body.less .fj.on{animation:none;opaci
 <body><div id="app"></div>
 <script>
 'use strict';
-const VERSION='v26.12.27.10.17', KEY='music.v2', OLD='music.v1'; // v1(한 사람)은 지우지 않고 v2의 첫 사람으로 옮겨요
+const VERSION='v26.12.29.23.05', KEY='music.v2', OLD='music.v1'; // v1(한 사람)은 지우지 않고 v2의 첫 사람으로 옮겨요
 const AVS=["tiger","rabbit","bear","cat","dog","mouse","ox","dragon","snake","horse","sheep","monkey","chicken","pig","frog","dino","penguin","turtle"], AVN=["호리","토리","고미","나비","뭉치","찍이","무리","미르","롱이","달리","몽이","숭이","꼬꼬","꿀이","구리","디노","빙이","꾸비"], AV_NEED=[0,0,10,20,30,...Array(13).fill(0)];
 /* ---------- 내 캐릭터: 배경색·소품·칭호 (SERIES 10) ---------- */
 const BGS=[['#FFE7A3','노랑'],['#FFE0C7','살구'],['#FAD4DA','분홍'],['#E5DAF7','보라'],['#CFE3FA','하늘'],['#D4EFD9','연두'],['#ffdda6','해돋이'],['#373661','별밤'],['#ffe5ec','벚꽃길'],['#7656ab','공연장'],['#a2e6ff','바다'],['#d7f0bd','숲속']];
@@ -2248,10 +2258,50 @@ function hearPage(){const w=hW(V.hw),kr=w[0]==='kr',p=V.hp<0?null:HP[V.hp];
   const nav=`<div class="hpl sc"><button class="nzb" data-back data-act="hback">명곡 듣기</button><button class="hpill ${p?'':'on'}" data-hw="${w[0]}">${kr?'민요':'음악가'} 이야기</button>${HP.map((x,i)=>x[1]===w[0]?`<button class="hpill ${x===p?'on':''}" data-hs="${i}">${x[2]}</button>`:'').join('')}</div>`;
   const dep=`<div class="hpl">${HD.map((t,i)=>`<button class="hpill ${V.hd===i?'on':''}" data-hd="${i}" aria-pressed="${V.hd===i}">${t}</button>`).join('')}</div><p>${hText()}</p>`,read='<button class="hpill" data-act="hsay">이야기 듣기</button>';
   const tune=(HTUNE[p?p[0]:w[0]]||[]).map(([id,n])=>`<button class="hpill go" data-hf="${id}">${n} 쳐 보기</button>`).join('');
-  if(!p)return nav+`<div class="hpg st"><div class="hsc por" ${kr?'':`style="${hFace(w)}"`}>${kr?hScene('kr1'):''}</div><div class="htx"><div class="hhd"><div><h2>${w[2]}</h2><small>${w[3]} · ${w[4]}</small></div></div>${dep}<div class="hpl">${read}${tune}</div>${kr?'':`<small class="cr">초상: 위키미디어 공용 · 저작권이 끝난 그림과 사진이에요</small>`}</div></div>`;
+  if(!p)return nav+`<div class="hpg st"><div class="hsc por" ${kr?'':`style="${hFace(w)}"`}>${kr?hScene('kr1'):''}</div><div class="htx"><div class="hhd"><div><h2>${w[2]}</h2><small>${w[3]} · ${w[4]}</small></div></div>${dep}<div class="hpl">${STORY[w[0]]?'<button class="hpill go" data-act="hmore">더 읽기</button>':''}${read}${tune}</div>${kr?'':`<small class="cr">초상: 위키미디어 공용 · 저작권이 끝난 그림과 사진이에요</small>`}</div></div>`;
   return nav+`<div class="hpg"><div class="hsc">${hScene(p[0])}</div><div class="htx"><div class="hhd">${kr?'':`<i style="${hFace(w)}"></i>`}<div><h2>${p[2]}</h2><small>${kr?'':w[1]+' · '}${p[3]} · ${p[4]}</small></div></div>${dep}<div class="hpl">${read}${tune}</div><small class="cr">연주: ${p[8]}</small></div>${p[11].length?`<div class="hmk">${p[11].map(([s,k,t],i)=>`<button data-hm="${s}" style="background:${HI[k][0]}" aria-label="${t}부터 듣기"><svg viewBox="0 0 48 48" aria-hidden="true">${HI[k][1]}</svg><span>${t}</span></button>`).join('')}</div>`:''}${hBar(p)}</div>`}
 const hT=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
 const hBar=(p,q)=>`<div class="hplr" id="hplr" data-p="${p[0]}"><button class="hb" data-act="hplay"></button><button class="hwv" data-hv ${q?'tabindex="-1" disabled':''} aria-label="듣고 싶은 곳을 눌러요">${[...p[10]].map(c=>`<i style="height:${8+parseInt(c,36)*92/35}%"></i>`).join('')}</button><small id="htm"></small></div>`;
+/*<STORY>*/
+const STORY_=`@viv|영어 위키백과
+빨강 머리 신부님|이탈리아의 물의 도시 베네치아에서 태어났어요. 아버지는 이발사로 일하다가 바이올린 연주자가 되었어요. 비발디는 아버지에게 바이올린을 배웠어요. 스물다섯 살에 신부님이 되었는데, 머리카락이 붉어서 ‘빨강 머리 신부님’으로 불렸어요.
+소녀들의 선생님|1703년, 비발디는 피에타라는 곳에서 바이올린을 가르치기 시작했어요. 부모와 헤어진 여자아이들이 함께 살며 음악을 배우던 곳이에요. 솜씨가 좋은 소녀들은 합주단과 합창단이 되었어요. 쇠창살 뒤에서 연주해서 손님들은 모습을 볼 수 없었어요. 비발디는 한때 한 달에 두 곡씩 새 협주곡을 지어 주어야 했어요.
+다시 찾은 음악|1725년에 ‘사계’가 악보로 나왔어요. 악보에는 봄, 여름, 가을, 겨울을 노래한 시가 함께 적혀 있어요. 비발디가 세상을 떠난 뒤 그의 음악은 오래 잊혔어요. 1926년에 이탈리아의 한 수도원에서 악보 묶음이 잔뜩 나왔어요. 사람들은 비발디의 음악을 다시 사랑하게 되었어요.
+*협주곡=혼자 연주하는 악기와 여럿이 서로 주고받는 곡/합주단=여럿이 함께 연주하는 모임/수도원=종교의 가르침을 따르는 사람들이 모여 사는 곳
+?연주하는 사람을 보지 않고 소리만 들으면 음악이 어떻게 다르게 느껴질까요?
+@bach|영어 위키백과
+여덟 남매의 막내|독일의 아이제나흐에서 여덟 남매의 막내로 태어났어요. 집안에는 음악가가 많았어요. 열 살에 부모님을 모두 여의고, 큰형의 집에서 다섯 해 동안 살았어요. 큰형도 오르간 연주자라서 바흐는 음악을 계속 배울 수 있었어요.
+먼 길을 걸어서|스무 살의 바흐는 이름난 오르간 연주자 북스테후데의 음악을 몹시 듣고 싶었어요. 그래서 뤼베크라는 도시까지 약 450킬로미터를 걸어갔다고 전해요. 서울에서 부산까지 가는 길보다도 멀어요. 바흐는 네 달쯤 지나서야 일하던 곳으로 돌아왔어요.
+일요일마다 노래를|서른여덟 살부터는 라이프치히의 교회에서 일했어요. 일요일과 명절마다 예배에서 부를 칸타타가 필요했어요. 지금 남아 있는 칸타타만 200곡이 넘어요. 바흐의 아이들 가운데 네 명도 작곡가가 되었어요. 바흐가 세상을 떠나고 79년 뒤, 스무 살의 멘델스존이 ‘마태 수난곡’을 지휘하자 사람들은 바흐의 음악에 다시 감탄했어요.
+*여의다=부모님이나 사랑하는 사람이 돌아가셔서 헤어지다/오르간=바람으로 많은 관을 울려 소리 내는 건반 악기/칸타타=노래 여러 곡과 악기 연주를 이어 놓은 곡
+?꼭 듣고 싶은 음악이 있다면 얼마나 먼 길까지 갈 수 있나요?
+@moz|영어 위키백과
+누나를 따라|지금의 오스트리아에 있는 잘츠부르크에서 태어났어요. 누나 나네를이 건반 악기를 배울 때, 세 살 모차르트는 옆에서 가만히 지켜보았어요. 선생님은 아버지였어요. 모차르트는 다섯 살에 짧은 곡을 지었고, 여덟 살에 첫 교향곡을 썼어요.
+온 유럽을 여행하며|아버지는 남매를 데리고 여러 나라로 연주 여행을 떠났어요. 뮌헨, 파리, 런던을 도는 여행은 3년 반이나 걸렸어요. 열네 살에는 로마의 성당에서 들은 합창곡을 외워서 악보로 적었다고 전해요. 어디까지가 정말인지는 지금도 의견이 갈려요.
+빈에서 보낸 열 해|스물다섯 살에 잘츠부르크의 궁정 일을 떠나 빈으로 갔어요. 이제는 스스로 연주회를 열고 곡을 지으며 살았어요. 나이가 훨씬 많은 하이든과 친구가 되었어요. 집에서는 찌르레기와 카나리아, 개를 길렀어요. 서른다섯 살에 세상을 떠났지만 800곡이 넘는 음악을 남겼어요.
+*교향곡=여러 악기가 함께 연주하는 긴 곡/궁정=임금이나 귀족이 살며 나랏일을 보던 곳/찌르레기=소리를 잘 흉내 내는 새
+?언니나 형, 친구를 보고 따라 배운 것이 있나요?
+@beet|베토벤 하우스 본, 영어 위키백과
+어린 시절|독일의 본에서 태어났어요. 다섯 살 무렵부터 아버지에게 음악을 배웠는데, 아버지는 아주 엄했어요. 일곱 살에는 사람들 앞에서 처음 연주했어요. 열두 살에는 직접 지은 곡이 악보로 나왔어요. 스물한 살에는 음악의 도시 빈으로 가서 하이든에게 배웠어요.
+귀가 들리지 않아도|스물일곱 살 무렵부터 귀가 잘 들리지 않기 시작했어요. 음악가에게는 몹시 두려운 일이었지요. 그래도 베토벤은 음악을 그만두지 않기로 마음먹었어요. 나팔처럼 생긴 보청기를 귀에 대고 소리를 들었어요. 나중에는 손님이 공책에 글을 써서 이야기했어요.
+마지막 교향곡|1824년 5월 7일, 빈에서 교향곡 9번 ‘합창’이 처음 울려 퍼졌어요. 연주가 끝나자 사람들이 크게 손뼉을 쳤어요. 베토벤이 알아채지 못하자 가수 카롤리네 웅거가 몸을 돌려 사람들을 보게 해 주었다고 전해요. ‘기쁨의 노래’가 바로 이 곡의 가락이에요.
+*교향곡=여러 악기가 함께 연주하는 긴 곡/보청기=소리를 크게 들려주는 도구/합창=여럿이 함께 부르는 노래
+?소리가 잘 들리지 않는 친구와는 어떻게 이야기하면 좋을까요?`;
+// 음악가 '더 읽기': @음악가|자료, 제목|글, *낱말=뜻, ?물음
+const STORY=Object.fromEntries(STORY_.split('@').slice(1).map(b=>{const [h,...l]=b.trim().split('\n'),[id,src]=h.split('|');
+  return [id,{src,t:l.filter(x=>!/^[*?]/.test(x)).map(x=>x.split('|')),w:l.find(x=>x[0]==='*').slice(1).split('/').map(x=>x.split('=')),q:l.find(x=>x[0]==='?').slice(1)}]}));
+function openStory(id){const L=HW.map(w=>w[0]).filter(x=>STORY[x]);let i=L.indexOf(id);if(i<0)return;hStop();
+  const o=overlay(''),box=o.firstChild,sp=t=>t.split(/(?<=[.?!]) /).map(x=>`<span>${x}</span>`).join(''),lb=k=>`<button class="lb" data-k="${k}">듣기</button>`,shut=()=>{window.speechSynthesis?.cancel();o.remove()};
+  box.classList.add('hst');box.tabIndex=-1;box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');
+  const draw=()=>{const w=hW(L[i]),r=STORY[L[i]];box.setAttribute('aria-label',w[1]+' 이야기');
+    box.innerHTML=`<div class="hss"><div class="hsh"><i style="${hFace(w)}"></i><div><h2>${w[2]}</h2><small>${w[3]} · ${w[4]}</small><small>자료: ${r.src}</small></div></div><div class="hsq">${r.t.map(([t,x],k)=>`<details${k?'':' open'}><summary>${t}</summary><p>${sp(x)}</p>${lb(k)}</details>`).join('')}<details><summary>낱말 풀이</summary><dl>${r.w.map(([a,c])=>`<dt>${a}</dt><dd>${c}</dd>`).join('')}</dl></details><div class="thk"><h3>함께 생각해요</h3><p>${r.q}</p>${lb('q')}</div></div></div><div class="hsb"><button data-c="-1" ${i?'':'disabled'}>‹ 앞</button><button data-x>닫기</button><button class="p" data-c="1" ${i<L.length-1?'':'disabled'}>다음 ›</button></div>`;box.focus({preventScroll:true})};
+  box.onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const {k,c}=b.dataset,r=STORY[L[i]];
+    if('x' in b.dataset){shut();if(L[i]!==V.hw)hOpen(L[i],-1);return}
+    if(c){window.speechSynthesis?.cancel();i+=+c;draw();return}
+    if(!S.learn||!S.sound){notice('소리를 켜 주세요','부모님 → 설정 → 화면·소리에서 켤 수 있어요.');return}
+    say(k==='q'?r.q:r.t[k].join('. '),true)};
+  o.onkeydown=e=>{if(e.key==='Escape')shut()};draw()}
+/*</STORY>*/
 /* 녹음 틀기: 한 번에 한 곡만. 화면을 떠나면 render가 멈춰요 */
 const HS={buf:new Map(),cur:null,pos:null,got:{}};
 function hLoad(id){if(!HS.buf.has(id)){if(HS.buf.size>3)HS.buf.delete(HS.buf.keys().next().value);
@@ -2815,6 +2865,7 @@ document.addEventListener('click',e=>{
     case'rhyear':rhyListen();break;
     case'hback':V.mode='map';V.sub='hear';V.ht=V.hw==='kr'?'kr':'who';render();break;
     case'hplay':{const id=t.closest('.hplr').dataset.p;if(HS.cur)hStop();else if(!checkRest())hPlay(id,HS.pos?.id===id?HS.pos.t:0);break}
+    case'hmore':openStory(V.hw);break;
     case'hsay':hStop();say(hText(),true);break;
     case'fgo':fallGo();break;case'fpick':V.mode='fpick';render();break;case'insplay':insPlay();break;case'jlisten':jListen();break;case'jgo':jGo();break;
     case'mplay':melPlay();break;case'minst':melStop();instPick();break;case'msheet':V.m.sheet=!V.m.sheet;melStop();render();break;case'mkor':melStop();S.melK=!S.melK;if(S.melK)S.mel=S.mel.replace(/[47]/g,'0');save();render();break;
