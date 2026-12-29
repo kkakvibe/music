@@ -754,6 +754,10 @@ body.less .fn.hit{animation:none;opacity:0}body.less .fj.on{animation:none;opaci
 @media(orientation:landscape){.ov .box.hst{width:min(calc(1160*var(--px)),96%)}.hss{grid-template-columns:40fr 60fr}.hsh{flex-direction:column;align-items:flex-start}.hsh i{width:100%;height:calc(330*var(--px));background-position:50% 20%}}
 .hsq{display:grid;gap:calc(9*var(--px));align-content:start}.hsb button:disabled{opacity:.4}.hst dl{margin:0 0 calc(14*var(--px));display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;font-size:max(16px,calc(19*var(--px)));line-height:1.5}.hst dt{font-weight:800;color:#6B4FA0}.hst dd{margin:0;word-break:keep-all}.hsb{flex:none}.ov:not(.giftDialog) .box.hst:not(.dress)>.hss{flex:1 1 auto}@media(orientation:landscape) and (max-height:560px){.hsh i{height:120px;width:120px}}
 /*</SCSS>*/
+/*<GCSS>*/
+.ly{display:grid;gap:calc(12*var(--px));padding:0 0 calc(12*var(--px))}.ly div{border-left:5px solid #C9B6EE;padding-left:calc(13*var(--px))}.ly b{display:block;font-size:max(19px,calc(24*var(--px)));color:#33284a;line-height:1.4;word-break:keep-all}.ly span{display:block;font-size:max(16px,calc(18.5*var(--px)));color:#6B4FA0;font-weight:600;line-height:1.5;word-break:keep-all}.hsh .sn{position:relative;overflow:hidden;display:block}.hsh .sn svg{position:absolute;inset:0;width:100%;height:100%}.hsh .sn img{position:absolute;left:8%;bottom:0;width:62%;height:82%;object-fit:contain;object-position:bottom}.hst .hsb button{padding:0 4px;word-break:keep-all;line-height:1.2}.ov .box.hst .nt{background:#E9E0F8;border-radius:calc(16*var(--px));padding:calc(12*var(--px)) calc(15*var(--px));margin:0}
+@media(max-width:480px){.hst .hsb{gap:6px}.hst .hsb button{font-size:15px}}
+/*</GCSS>*/
 /*<HCSS>*/
 /*HEAR*/
 .lvs .lv p{word-break:keep-all}.hcd small u{text-decoration:none}
@@ -782,7 +786,7 @@ body.less .fn.hit{animation:none;opacity:0}body.less .fj.on{animation:none;opaci
 <body><div id="app"></div>
 <script>
 'use strict';
-const VERSION='v26.12.29.23.51', KEY='music.v2', OLD='music.v1'; // v1(한 사람)은 지우지 않고 v2의 첫 사람으로 옮겨요
+const VERSION='v26.12.30.08.55', KEY='music.v2', OLD='music.v1'; // v1(한 사람)은 지우지 않고 v2의 첫 사람으로 옮겨요
 const AVS=["tiger","rabbit","bear","cat","dog","mouse","ox","dragon","snake","horse","sheep","monkey","chicken","pig","frog","dino","penguin","turtle"], AVN=["호리","토리","고미","나비","뭉치","찍이","무리","미르","롱이","달리","몽이","숭이","꼬꼬","꿀이","구리","디노","빙이","꾸비"], AV_NEED=[0,0,10,20,30,...Array(13).fill(0)];
 /* ---------- 내 캐릭터: 배경색·소품·칭호 (SERIES 10) ---------- */
 const BGS=[['#FFE7A3','노랑'],['#FFE0C7','살구'],['#FAD4DA','분홍'],['#E5DAF7','보라'],['#CFE3FA','하늘'],['#D4EFD9','연두'],['#ffdda6','해돋이'],['#373661','별밤'],['#ffe5ec','벚꽃길'],['#7656ab','공연장'],['#a2e6ff','바다'],['#d7f0bd','숲속']];
@@ -2259,7 +2263,7 @@ function hearPage(){const w=hW(V.hw),kr=w[0]==='kr',p=V.hp<0?null:HP[V.hp];
   const dep=`<div class="hpl">${HD.map((t,i)=>`<button class="hpill ${V.hd===i?'on':''}" data-hd="${i}" aria-pressed="${V.hd===i}">${t}</button>`).join('')}</div><p>${hText()}</p>`,read='<button class="hpill" data-act="hsay">이야기 듣기</button>';
   const tune=(HTUNE[p?p[0]:w[0]]||[]).map(([id,n])=>`<button class="hpill go" data-hf="${id}">${n} 쳐 보기</button>`).join('');
   if(!p)return nav+`<div class="hpg st"><div class="hsc por" ${kr?'':`style="${hFace(w)}"`}>${kr?hScene('kr1'):''}</div><div class="htx"><div class="hhd"><div><h2>${w[2]}</h2><small>${w[3]} · ${w[4]}</small></div></div>${dep}<div class="hpl">${STORY[w[0]]?'<button class="hpill go" data-act="hmore">더 읽기</button>':''}${read}${tune}</div>${kr?'':`<small class="cr">초상: 위키미디어 공용 · 저작권이 끝난 그림과 사진이에요</small>`}</div></div>`;
-  return nav+`<div class="hpg"><div class="hsc">${hScene(p[0])}</div><div class="htx"><div class="hhd">${kr?'':`<i style="${hFace(w)}"></i>`}<div><h2>${p[2]}</h2><small>${kr?'':w[1]+' · '}${p[3]} · ${p[4]}</small></div></div>${dep}<div class="hpl">${read}${tune}</div><small class="cr">연주: ${p[8]}</small></div>${p[11].length?`<div class="hmk">${p[11].map(([s,k,t],i)=>`<button data-hm="${s}" style="background:${HI[k][0]}" aria-label="${t}부터 듣기"><svg viewBox="0 0 48 48" aria-hidden="true">${HI[k][1]}</svg><span>${t}</span></button>`).join('')}</div>`:''}${hBar(p)}</div>`}
+  return nav+`<div class="hpg"><div class="hsc">${hScene(p[0])}</div><div class="htx"><div class="hhd">${kr?'':`<i style="${hFace(w)}"></i>`}<div><h2>${p[2]}</h2><small>${kr?'':w[1]+' · '}${p[3]} · ${p[4]}</small></div></div>${dep}<div class="hpl">${SONG[p[0]]?`<button class="hpill go" data-act="hsong">${SONG[p[0]].v.length?'노랫말':'노래 이야기'}</button>`:''}${read}${tune}</div><small class="cr">연주: ${p[8]}</small></div>${p[11].length?`<div class="hmk">${p[11].map(([s,k,t],i)=>`<button data-hm="${s}" style="background:${HI[k][0]}" aria-label="${t}부터 듣기"><svg viewBox="0 0 48 48" aria-hidden="true">${HI[k][1]}</svg><span>${t}</span></button>`).join('')}</div>`:''}${hBar(p)}</div>`}
 const hT=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
 const hBar=(p,q)=>`<div class="hplr" id="hplr" data-p="${p[0]}"><button class="hb" data-act="hplay"></button><button class="hwv" data-hv ${q?'tabindex="-1" disabled':''} aria-label="듣고 싶은 곳을 눌러요">${[...p[10]].map(c=>`<i style="height:${8+parseInt(c,36)*92/35}%"></i>`).join('')}</button><small id="htm"></small></div>`;
 /*<STORY>*/
@@ -2374,6 +2378,104 @@ function openStory(id){const L=HW.map(w=>w[0]).filter(x=>STORY[x]);let i=L.index
     say(k==='q'?r.q:r.t[k].join('. '),true)};
   o.onkeydown=e=>{if(e.key==='Escape')shut()};draw()}
 /*</STORY>*/
+/*<SONG>*/
+const SONG_=`@kr1|노랫말: 위키문헌 · 이야기: 국가기록원
+#1절
+아리랑 아리랑 아라리요|노래의 흥을 돋우는 소리예요. 무슨 뜻인지는 여러 이야기가 있고, 정해진 답은 없어요.
+아리랑 고개로 넘어간다|산길 고개를 넘어 멀리 떠나가요.
+나를 버리고 가시는 님은|나를 두고 떠나는 사랑하는 사람은
+십 리도 못 가서 발병 난다|얼마 못 가서 발이 아플 거예요. 그만큼 보내기 싫은 마음이에요.
+#2절
+청천하늘엔 잔별도 많고|맑고 푸른 하늘에는 작은 별이 많고
+우리네 가슴엔 꿈도 많다|우리 마음속에는 꿈이 많아요.
+!영화에서 온 나라로|1926년에 나운규 감독이 ‘아리랑’이라는 영화를 만들었어요. 소리가 나오지 않는 무성 영화였어요. 영화는 두 해가 넘게 온 나라를 돌며 상영되었어요. 영화와 함께 이 노래도 널리 퍼졌어요.
+*님=사랑하는 사람/십 리=4킬로미터쯤 되는 거리/발병=발이 아픈 병/청천=맑고 푸른 하늘
+?소중한 사람이 멀리 떠날 때 어떤 말을 해 주고 싶나요?
+@kr2|노랫말: 위키문헌 · 이야기: 경남신문
+#1절
+날 좀 보소 날 좀 보소 날 좀 보소|나를 좀 봐 주세요!
+동지섣달 꽃 본 듯이 날 좀 보소|한겨울에 핀 꽃을 본 것처럼 반갑게 봐 주세요.
+#후렴
+아리아리랑 쓰리쓰리랑 아라리가 났네|흥을 돋우는 소리예요. 여럿이 함께 불러요.
+아리랑 고개로 넘어간다|아리랑 고개를 넘어가요.
+#2절
+정든 임이 오시는데 인사를 못해|좋아하는 사람이 오는데 부끄러워서 인사도 못 하고
+행주치마 입에 물고 입만 벙긋|앞치마를 입에 물고 입만 벙긋했어요.
+!100년 전 음반|1926년에 김금화라는 소리꾼이 부른 음반이 나왔어요. 지금까지 찾은 밀양 아리랑 기록 가운데 가장 오래된 것이에요. 라디오에서도 이 노래가 자주 나왔어요.
+*동지섣달=음력 11월과 12월, 한겨울/정든=정이 깊이 든/임=사랑하는 사람/행주치마=부엌일을 할 때 앞에 두르는 치마
+?한겨울에 꽃을 만나면 어떤 기분일까요?
+@kr3|노랫말: 한국민족문화대백과사전
+#1절
+문경새재는 웬 고갠고|문경새재는 어떤 고개이기에 이럴까요?
+구부야 구부구부가 눈물이로구나|굽이굽이 돌 때마다 눈물이 나요.
+#후렴
+아리아리랑 스리스리랑 아라리가 났네|흥을 돋우는 소리예요. 여럿이 함께 받아서 불러요.
+아리랑 응응응 아라리가 났네|‘응응응’은 콧소리를 섞어 멋을 내는 곳이에요.
+#2절
+서산에 지는 해는 지고 싶어 지느냐|서쪽 산으로 지는 해는 지고 싶어서 질까요?
+날 두고 가신 임은 가고 싶어 가느냐|나를 두고 간 사람은 가고 싶어서 갔을까요? 그렇지 않을 거라고 믿는 마음이에요.
+!돌아가며 지어 부르기|진도에서는 이 노래를 ‘아리랑 타령’이라고도 불러요. 한 사람이 앞부분을 부르면 모두 후렴으로 받아요. 다음 사람은 새로운 노랫말을 지어 이어 부를 수 있어요. 그래서 노랫말이 아주 많아요.
+*문경새재=경상북도 문경에 있는 높은 고개/구부야 구부구부=굽이굽이, 길이 여러 번 구부러진 모양/서산=서쪽에 있는 산
+?오늘 있었던 일로 노랫말 한 줄을 지어 볼까요?
+@kr4|노랫말: 위키문헌 · 이야기: 한국민족문화대백과사전
+#후렴
+아리아리 쓰리쓰리 아라리요|흥을 돋우는 소리예요.
+아리아리 고개로 넘어간다|아리아리 고개를 넘어가요.
+#1절
+열라는 콩팥은 왜 아니 열고|열리라는 콩과 팥은 왜 안 열리고
+아주까리 동백은 왜 여는가|기름 짜는 열매만 왜 열리나요? 뜻대로 되지 않아 투덜대는 말이에요.
+!모를 심던 노래|강원도에서는 여럿이 모를 심을 때 ‘자진아라리’를 불렀어요. 소리꾼들이 그 노래를 곱게 다듬은 것이 강원도 아리랑이에요. 1930년대에는 음반과 라디오로 널리 퍼졌어요.
+*콩팥=여기에서는 콩과 팥/아주까리=씨에서 기름을 짜는 풀/동백=강원도에서는 생강나무를 동백이라고도 해요/모=논에 옮겨 심는 어린 벼
+?힘든 일을 할 때 노래를 부르면 어떤 점이 좋을까요?
+@kr5|노랫말과 이야기: 한국민족문화대백과사전
+#달이 떠요
+달떠온다 달떠온다 강강술래|달이 떠올라요! ‘강강술래’는 모두 함께 받는 소리예요.
+동해동창 달떠온다 강강술래|동쪽 바다, 동쪽 창에 달이 떠올라요.
+팔월이라 한가위날 강강술래|음력 8월, 추석날이에요.
+#뛰어 봐요
+앞에가는 군사들아 강강술래|앞에서 도는 친구들아
+발맞춰서 뛰어가세 강강술래|발을 맞추어 뛰어가자!
+곁에사람 보기좋게 강강술래|옆에 있는 사람이 보기 좋게
+먼데사람 듣기좋게 강강술래|멀리 있는 사람도 듣기 좋게
+!보름달 아래 손잡고|추석이 가까워지면 소녀들이 먼저 ‘아기 강강술래’를 했어요. 추석 무렵 밤에는 어른들이 모였어요. 달이 뜨면 스무 명에서 서른 명이 손을 잡고 오른쪽으로 돌며 불렀어요.
+*한가위=추석/동창=동쪽으로 난 창문/군사=군인, 여기에서는 함께 도는 사람들/받는소리=여럿이 함께 따라 부르는 부분
+?식구들과 손을 잡고 돌면 어떤 앞소리를 해 보고 싶나요?
+@kr6|이야기: 국립국악원 국악사전, 한국민족문화대백과사전
+!무엇이 나올까요?|바람이 불고, 달이 밝고, 눈이 와요. 절마다 다른 풍경이 나와요. 군밤은 후렴에 나와요. 후렴에서는 군밤과 함께 날밤도 외쳐요.
+!군밤 장수처럼|옛날에는 겨울 길거리에서 밤을 구워 팔았어요. 짧은 말을 되풀이해서 신이 나요. 장단보다 조금 앞이나 뒤에서 나오는 소리가 많아서 더 재미있어요.
+!누가 지었을까요?|1920년대와 1930년대에 이 노래의 음반이 여러 장 나왔어요. 부르는 사람마다 노랫말과 가락이 조금씩 달랐어요. 1932년 음반에는 작곡가 전수린의 이름이 적혀 있어요. 처음부터 그가 지었는지는 분명하지 않아요.
+*군밤=불에 구운 밤/생률=굽거나 삶지 않은 날밤/후렴=절마다 되풀이해서 부르는 부분
+?길거리에서 무언가를 판다면 어떤 노래로 알리고 싶나요?
+@kr7|노랫말과 이야기: 한국민족문화대백과사전
+#1절
+도라지 도라지 백도라지|도라지야, 하얀 도라지야!
+심심산천에 백도라지|깊고 깊은 산속에 핀 하얀 도라지야!
+한두 뿌리만 캐어도 대바구니로 반실만 되노나|한두 뿌리만 캐도 대바구니가 반이나 차요. 도라지가 그만큼 커서 신이 났어요.
+#후렴
+에헤요 에헤요 에헤애야|흥이 나서 내는 소리예요.
+어여라 난다 지화자 좋다|신나요, 참 좋아요!
+저기 저 산 밑에 도라지가 한들한들|저 산 아래에서 도라지가 바람에 흔들려요.
+!느린 노래에서 신나는 노래로|옛날에는 황해도 은율에서 많이 불렀는데, 아주 느린 노래였다고 해요. 지금 부르는 도라지 타령은 나중에 새로 생긴 경쾌한 노래예요.
+*백도라지=하얀 꽃이 피는 도라지/심심산천=깊고 깊은 산과 냇물/대바구니=대나무로 엮은 바구니/반실=여기에서는 반쯤 차는 것/한들한들=가볍게 자꾸 흔들리는 모양
+?산이나 텃밭에서 무언가를 캐거나 따 본 적이 있나요?`;
+// 민요 '노랫말': @곡|자료, #절, 노랫말|풀이, !제목|이야기, *낱말=뜻, ?물음
+const SONG=Object.fromEntries(SONG_.split('@').slice(1).map(b=>{const [h,...l]=b.trim().split('\n'),[id,src]=h.split('|'),v=[];
+  for(const x of l)if(x[0]==='#')v.push([x.slice(1),[]]);else if(!/[!*?]/.test(x[0]))v.at(-1)[1].push(x.split('|'));
+  return [id,{src,v,t:l.filter(x=>x[0]==='!').map(x=>x.slice(1).split('|')),w:l.find(x=>x[0]==='*').slice(1).split('/').map(x=>x.split('=')),q:l.find(x=>x[0]==='?').slice(1)}]}));
+function openSong(id){const L=HP.map((p,i)=>[p,i]).filter(([p])=>SONG[p[0]]);let i=L.findIndex(([p])=>p[0]===id);if(i<0)return;hStop();
+  const o=overlay(''),box=o.firstChild,sp=t=>t.split(/(?<=[.?!]) /).map(x=>`<span>${x}</span>`).join(''),lb=k=>`<button class="lb" data-k="${k}">듣기</button>`,
+    shut=()=>{window.speechSynthesis?.cancel();o.remove();if(L[i][1]!==V.hp)hOpen('kr',L[i][1])};
+  box.classList.add('hst');box.tabIndex=-1;box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');
+  const draw=()=>{const p=L[i][0],r=SONG[p[0]],n=r.v.length;box.setAttribute('aria-label',p[2]+' 노랫말');
+    box.innerHTML=`<div class="hss"><div class="hsh"><i class="sn">${hScene(p[0])}</i><div><h2>${p[2]}</h2><small>${p[3]}</small><small>${r.src}</small></div></div><div class="hsq">${n?'':'<p class="nt">이 노래는 노랫말 대신 이야기를 담았어요. 노래를 들으며 귀 기울여 보세요.</p>'}${r.v.map(([t,l],k)=>`<details open><summary>${t}</summary><div class="ly">${l.map(([a,c])=>`<div><b>${a}</b><span>${c}</span></div>`).join('')}</div>${lb('v'+k)}</details>`).join('')}${r.t.map(([t,x],k)=>`<details${n?'':' open'}><summary>${t}</summary><p>${sp(x)}</p>${lb('t'+k)}</details>`).join('')}<details><summary>낱말 풀이</summary><dl>${r.w.map(([a,c])=>`<dt>${a}</dt><dd>${c}</dd>`).join('')}</dl></details><div class="thk"><h3>함께 생각해요</h3><p>${r.q}</p>${lb('q')}</div></div></div><div class="hsb"><button data-c="-1" ${i?'':'disabled'}>‹ 앞</button><button data-x>닫기</button><button data-p>노래 듣기</button><button class="p" data-c="1" ${i<L.length-1?'':'disabled'}>다음 ›</button></div>`;box.focus({preventScroll:true})};
+  box.onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const {k,c}=b.dataset,p=L[i][0],r=SONG[p[0]];
+    if('x' in b.dataset){hStop();shut();return}
+    if('p' in b.dataset){if(HS.cur)hStop();else hPlay(p[0]);return}
+    if(c){window.speechSynthesis?.cancel();hStop();i+=+c;draw();return}
+    if(!S.learn||!S.sound){notice('소리를 켜 주세요','부모님 → 설정 → 화면·소리에서 켤 수 있어요.');return}
+    hStop();say(k==='q'?r.q:k[0]==='v'?r.v[+k.slice(1)][1].map(x=>x.join('. ')).join(' '):r.t[+k.slice(1)].join('. '),true)};
+  o.onkeydown=e=>{if(e.key==='Escape'){hStop();shut()}};draw()}
+/*</SONG>*/
 /* 녹음 틀기: 한 번에 한 곡만. 화면을 떠나면 render가 멈춰요 */
 const HS={buf:new Map(),cur:null,pos:null,got:{}};
 function hLoad(id){if(!HS.buf.has(id)){if(HS.buf.size>3)HS.buf.delete(HS.buf.keys().next().value);
@@ -2386,7 +2488,7 @@ function hStop(){const c=HS.cur;if(!c)return;HS.pos={id:c.id,t:hPos()};HS.cur=nu
 // 3분의 2쯤 들으면 '들었어요'로 적어요. 배지는 다 듣고 나서 알려 줘요
 function hTick(){const c=HS.cur;if(!c)return;const t=hPos();if(V.mode==='hpage'){HS.got[c.id]=(HS.got[c.id]||0)+Math.max(0,t-(c.last??c.from));c.last=t;if(HS.got[c.id]>c.dur*.6)S.game['hp_'+c.id]=1}
   if(t>=c.dur-.06){const id=c.id;hStop();HS.pos=null;if(V.mode==='hpage'&&S.game['hp_'+id]){save();showToasts()}}hUI()}
-function hUI(){const b=document.getElementById('hplr');if(!b)return;const id=b.dataset.p,p=hP(id),on=HS.cur?.id===id,t=on||HS.pos?.id===id?hPos():0,B=b.querySelector('.hb'),w=on&&HS.cur.t0==null;
+function hUI(){const sb=document.querySelector('.hst [data-p]');if(sb)sb.textContent=HS.cur?'노래 멈추기':'노래 듣기';const b=document.getElementById('hplr');if(!b)return;const id=b.dataset.p,p=hP(id),on=HS.cur?.id===id,t=on||HS.pos?.id===id?hPos():0,B=b.querySelector('.hb'),w=on&&HS.cur.t0==null;
   const st=w?'w':on?'1':'0';if(B.dataset.st!==st){B.dataset.st=st;B.setAttribute('aria-label',on?'멈추기':'듣기');B.innerHTML=w?'…':`<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="${on?'M6 4h4v16H6zM14 4h4v16h-4z':'M7 3.500v17l14-8.500z'}"/></svg>`}
   const i=b.querySelectorAll('.hwv i'),n=Math.round(t/p[9]*i.length);i.forEach((x,k)=>x.classList.toggle('on',k<n));document.getElementById('htm').textContent=hT(t)+' / '+hT(p[9]);
   const m=[...app.querySelectorAll('.hmk button')];let k=-1;if(on||t)m.forEach((x,j)=>{if(+x.dataset.hm<=t+.1)k=j});m.forEach((x,j)=>x.classList.toggle('on',j===k))}
@@ -2938,6 +3040,8 @@ document.addEventListener('click',e=>{
     case'hback':V.mode='map';V.sub='hear';V.ht=V.hw==='kr'?'kr':'who';render();break;
     case'hplay':{const id=t.closest('.hplr').dataset.p;if(HS.cur)hStop();else if(!checkRest())hPlay(id,HS.pos?.id===id?HS.pos.t:0);break}
     case'hmore':openStory(V.hw);break;
+    case'hsong':openSong(HP[V.hp][0]);break;
+    case'hmore':openStory(V.hw);break;
     case'hsay':hStop();say(hText(),true);break;
     case'fgo':fallGo();break;case'fpick':V.mode='fpick';render();break;case'insplay':insPlay();break;case'jlisten':jListen();break;case'jgo':jGo();break;
     case'mplay':melPlay();break;case'minst':melStop();instPick();break;case'msheet':V.m.sheet=!V.m.sheet;melStop();render();break;case'mkor':melStop();S.melK=!S.melK;if(S.melK)S.mel=S.mel.replace(/[47]/g,'0');save();render();break;
@@ -3010,7 +3114,7 @@ const CR = (() => {
   document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('[data-cr]'); if (b) open(b); });
   return { back };
 })();
-const CREDIT = {"app":"음악이랑 놀자!","tabs":[["자료와 소리",[["악보 기호 글꼴","Bravura · © Steinberg Media Technologies GmbH","OFL 1.1","https://github.com/steinbergmedia/bravura"],["피아노 소리","Salamander Grand Piano V3 · Alexander Holm · 3초로 자르고 다시 저장했어요","CC BY 3.0","https://archive.org/details/SalamanderGrandPianoV3"],["서양 악기 소리","VSCO 2 Community Edition · Versilian Studios · 바이올린, 클라리넷, 트럼펫, 플루트, 오보에, 첼로, 호른, 트롬본, 하프, 팀파니","CC0","https://github.com/sgossner/VSCO-2-CE"],["우리 악기 소리","국립국악원 〈국악기 디지털 음원〉 · 자르고 음 높이와 크기를 다듬었어요","공공누리 제1유형","https://www.gugak.go.kr/digitaleum/front/monotone/list.do"],["클래식 가락","비창 3악장과 엘리제를 위하여는 Mutopia Project 악보를 보고 줄여 편곡했어요","CC0","https://www.mutopiaproject.org/"],["동요와 그 밖의 가락","저작권 보호 기간이 지난 옛 가락을 새로 편곡했어요","직접 만듦"],["북, 베이스, 똑딱 소리","앱이 스스로 만드는 소리예요","직접 만듦"],["문제와 설명","새로 썼어요","직접 만듦"],["캐릭터, 앱 아이콘, 효과음","인공지능 도구로 만든 그림과 소리의 사용 조건을 확인하고 있어요","확인 중"],["시작 화면 글꼴","동글(Dongle) · © 2021 The Dongle Project Authors","OFL 1.1","https://github.com/yangheeryu/Dongle"]],"이 앱은 국립국악원의 공식 제품이 아니에요."],["명곡 녹음",[["비발디 봄","존 해리슨(바이올린)과 위치타 주립대 실내악단","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_1_Spring_mvt_1_Allegro_-_John_Harrison_violin.oga"],["비발디 겨울","미국 공군 군악대 현악 합주단","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_4_Winter_Air_Force_Strings_-_United_States_Air_Force_Band.mp3"],["바흐 G선상의 아리아","미국 공군 군악대 현악 합주단","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Air_-_Air_Force_Strings_-_United_States_Air_Force_Band.mp3"],["바흐 첼로 모음곡 1번","크리스(위키미디어 이용자 Fopseh)","CC0","https://commons.wikimedia.org/wiki/File:Bach_Cello_Suite_1_Prelude_%28BWV_1007%29_Played_by_Chris.ogg"],["바흐 토카타와 푸가","아슈타르 무아라(파이프 오르간)","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Toccata_et_Fugue_BWV565.ogg"],["모차르트 작은별 변주곡","안드리 본다렌코(피아노)","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Mozart_Ah_vous_dirai-je%2C_Maman.ogg"],["모차르트 피가로의 결혼 서곡","무소펜 교향악단","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Mozart_-_Le_nozze_di_Figaro%2C_K492_-_Overture_%28Musopen_Symphony%29.flac"],["모차르트 아이네 클라이네 나흐트무지크","어드벤트 실내 관현악단","CC BY-SA 2.0","https://commons.wikimedia.org/wiki/File:Mozart_-_Eine_kleine_Nachtmusik_-_1._Allegro.ogg"],["베토벤 영웅 교향곡","무소펜 교향악단","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Beethoven_-_Symphony_No._3_in_E_flat_major%2C_Op._55_%27Eroica%27_-_I._Allegro_con_brio_%28Musopen_Symphony%29.flac"],["베토벤 에그몬트 서곡","무소펜 교향악단","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Beethoven_-_Egmont_Overture%2C_Op._84_%28Musopen_Symphony%29.flac"],["로시니 윌리엄 텔 서곡","미국 해병대 군악대, 티머시 폴리 지휘","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Gioachino_Rossini%2C_William_Tell_Overture_%28military_band_version%2C_2000%29.ogg"],["쇼팽 강아지 왈츠","올가 구레비치(피아노)","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Chopin_-_Waltz_No._6_in_D-flat_major%2C_Op._64%2C_No._1_%27Minute%27_%28Olga_Gurevich%29.flac"],["쇼팽 빗방울 전주곡","eldüendesüarez(피아노)","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Chopin_-_Prelude_in_D-flat_Op-28_No-15_%28Raindrop%29_%28Piano_Performance_by_eld%C3%BCendes%C3%BCarez%29.wav"],["슈만 트로이메라이","무소펜에 실린 피아노 연주(연주자 이름은 적혀 있지 않음)","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Robert_Schumann_-_scenes_from_childhood%2C_op._15_-_vii._dreaming.ogg"],["멘델스존 핑갈의 동굴","무소펜 교향악단","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Mendelssohn_-_Hebrides_Overture%2C_Op._26_%28Musopen_Symphony%29.flac"],["드뷔시 달빛","라우렌스 후드하르트(피아노)","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Clair_de_lune_%28Claude_Debussy%29_Suite_bergamasque.ogg"],["브람스 헝가리 무곡 1번","미국 공군 군악대 현악 합주단","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Hungarian_Dance_No._1_-_Strolling_Strings_-_United_States_Air_Force_Band.mp3"],["브람스 헝가리 무곡 5번","풀다 교향악단, 지몬 신들러 지휘","EFF 공개 오디오 라이선스","https://commons.wikimedia.org/wiki/File:Johannes_Brahms_-_Ungarischer_Tanz_5_g-moll.ogg"],["요한 슈트라우스 아름답고 푸른 도나우","미국 해병대 군악대","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:%22An_der_sch%C3%B6nen%2C_blauen_Donau%22_performed_by_the_U.S._Marine_Band.flac"],["비제 카르멘 전주곡","무소펜에 실린 관현악 연주","CC0","https://commons.wikimedia.org/wiki/File:Carmen_-_Prelude_to_Act_1.ogg"],["비제 투우사의 노래","무소펜에 실린 오페라 녹음","CC0","https://commons.wikimedia.org/wiki/File:Bizet_-_Carmen_-_Toreador_Song_%28French%2C_Musopen%29.ogg"],["생상스 백조","시애틀 청소년 교향악단, 빌렘 소콜 지휘","CC BY-SA 2.0","https://commons.wikimedia.org/wiki/File:Camille_Saint-Sa%C3%ABns_-_The_Carnival_of_the_Animals.ogg"],["생상스 코끼리","시애틀 청소년 교향악단, 빌렘 소콜 지휘","CC BY-SA 2.0","https://commons.wikimedia.org/wiki/File:Camille_Saint-Sa%C3%ABns_-_The_Carnival_of_the_Animals.ogg"],["차이콥스키 러시아 춤","필립 밀먼 지휘","CC BY 3.0","https://commons.wikimedia.org/wiki/File:Tchaikovsky_-_Nutcracker_Suite_-_Russian_Dance_-_Philip_Milman_-_Lud_and_Schlatts_Musical_Emporium.wav"],["그리그 아침의 기분","무소펜 교향악단","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Grieg_-_Peer_Gynt_Suite_No._1%2C_Op._46_-_I._Morning_Mood_%28Musopen_Symphony%29.flac"],["그리그 산왕의 궁전에서","무소펜 교향악단","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Grieg_-_Peer_Gynt_Suite_No._1%2C_Op._46_-_IV._In_the_Hall_of_the_Mountain_King_%28Musopen_Symphony%29.flac"],["림스키코르사코프 왕벌의 비행","미국 공군 군악대 현악 합주단","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Flight_of_the_Bumblebee_-_Strolling_Strings_-_United_States_Air_Force_Band.mp3"],["우리 음악 경기 아리랑","한국저작권위원회 공유마당","CC BY 4.0","https://commons.wikimedia.org/wiki/File:Gyeonggi_Arirang.wav"],["우리 음악 밀양 아리랑","한국저작권위원회 공유마당","CC BY 4.0","https://commons.wikimedia.org/wiki/File:Miryang_Arirang.wav"],["우리 음악 진도 아리랑","한국저작권위원회 공유마당","CC BY 4.0","https://commons.wikimedia.org/wiki/File:Jindo_Arirang.wav"],["우리 음악 강원도 아리랑","한국저작권위원회 공유마당","CC BY 4.0","https://commons.wikimedia.org/wiki/File:Gangwondo_Arirang.wav"],["우리 음악 강강술래","한국저작권위원회 공유마당","CC BY 4.0","https://commons.wikimedia.org/wiki/File:Ganggangsullae.wav"],["우리 음악 군밤 타령","한국저작권위원회 공유마당","CC BY 4.0","https://commons.wikimedia.org/wiki/File:Gunbam_Taryeong.wav"],["우리 음악 도라지 타령","한국저작권위원회 공유마당","CC BY 4.0","https://commons.wikimedia.org/wiki/File:Doraji_Taryeong.wav"]],"곡의 한 부분을 잘라 이어 붙이고, 한 줄 소리(모노)로 바꾸고 크기를 고르게 했어요. 고친 녹음도 처음 녹음과 같은 조건을 따라요. 연주한 분과 단체가 이 앱을 추천하거나 보증한 것은 아니에요."],["음악가 초상",[["비발디 초상","그린 사람 모름","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Vivaldi.jpg"],["바흐 초상","엘리아스 고틀로프 하우스만 그림","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg"],["모차르트 초상","바르바라 크라프트 그림","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Wolfgang-amadeus-mozart_1.jpg"],["베토벤 초상","요제프 카를 슈틸러 그림","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Beethoven.jpg"],["로시니 초상","빈첸초 카무치니 그림","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Rossini-portrait-0.jpg"],["쇼팽 초상","루이오귀스트 비송 사진","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Frederic_Chopin_photo.jpeg"],["슈만 초상","요제프 크리후버 그림","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Robert_Schumann_1839.jpg"],["멘델스존 초상","제임스 워런 차일드 그림","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Mendelssohn_Bartholdy.jpg"],["브람스 초상","C. 브라슈 사진","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:JohannesBrahms.jpg"],["요한 슈트라우스 초상","프리츠 루크하르트 사진","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Johann_Strauss_II_%283%29.jpg"],["비제 초상","에티엔 카르자 사진","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Georges_bizet.jpg"],["생상스 초상","나다르 사진","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Saintsaens.jpg"],["차이콥스키 초상","에밀 로이틀링거 사진","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Tchaikovsky_by_Reutlinger_%28cropped%29.jpg"],["그리그 초상","엘리엇 앤드 프라이 사진","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Edvard_Grieg_%281888%29_by_Elliot_and_Fry_-_02.jpg"],["림스키코르사코프 초상","찍은 사람 이름을 읽을 수 없음","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:1905_Nikolai_Rimsky-Korsakov_%28cropped%29.jpg"],["드뷔시 초상","나다르 사진","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Claude_Debussy_ca_1908%2C_foto_av_F%C3%A9lix_Nadar.jpg"]],"크기를 줄였어요. 저작권 보호 기간이 지난 그림과 사진이에요."],["사용 조건 글",[["OFL 1.1","Bravura 악보 글꼴","ofl-bravura.txt"],["CC BY 3.0","Salamander 피아노 소리, 명곡 녹음 1곡","cc-by-3.0.txt"],["CC0 1.0","VSCO 2 악기 소리, Mutopia 악보, 명곡 녹음 3곡","cc0-1.0.txt"],["CC BY 4.0","우리 민요 녹음 7곡","cc-by-4.0.txt"],["CC BY-SA 4.0","명곡 녹음 3곡","cc-by-sa-4.0.txt"],["CC BY-SA 2.0","명곡 녹음 3곡","cc-by-sa-2.0.txt"],["공공누리 제1유형","국립국악원 우리 악기 소리","kogl-1.txt"],["OFL 1.1","동글 글꼴","ofl-dongle.txt"]],"만든 곳이 쓴 글이라 거의 영어예요. 인터넷 없이도 볼 수 있어요."]]};
+const CREDIT = {"app":"음악이랑 놀자!","tabs":[["자료와 소리",[["악보 기호 글꼴","Bravura · © Steinberg Media Technologies GmbH","OFL 1.1","https://github.com/steinbergmedia/bravura"],["민요 노랫말과 이야기","전해 오는 노랫말 · 위키문헌, 한국민족문화대백과사전 · 풀이는 직접 썼어요","전래 민요","https://ko.wikisource.org/wiki/아리랑"],["피아노 소리","Salamander Grand Piano V3 · Alexander Holm · 3초로 자르고 다시 저장했어요","CC BY 3.0","https://archive.org/details/SalamanderGrandPianoV3"],["서양 악기 소리","VSCO 2 Community Edition · Versilian Studios · 바이올린, 클라리넷, 트럼펫, 플루트, 오보에, 첼로, 호른, 트롬본, 하프, 팀파니","CC0","https://github.com/sgossner/VSCO-2-CE"],["우리 악기 소리","국립국악원 〈국악기 디지털 음원〉 · 자르고 음 높이와 크기를 다듬었어요","공공누리 제1유형","https://www.gugak.go.kr/digitaleum/front/monotone/list.do"],["클래식 가락","비창 3악장과 엘리제를 위하여는 Mutopia Project 악보를 보고 줄여 편곡했어요","CC0","https://www.mutopiaproject.org/"],["동요와 그 밖의 가락","저작권 보호 기간이 지난 옛 가락을 새로 편곡했어요","직접 만듦"],["북, 베이스, 똑딱 소리","앱이 스스로 만드는 소리예요","직접 만듦"],["문제와 설명","새로 썼어요","직접 만듦"],["캐릭터, 앱 아이콘, 효과음","인공지능 도구로 만든 그림과 소리의 사용 조건을 확인하고 있어요","확인 중"],["시작 화면 글꼴","동글(Dongle) · © 2021 The Dongle Project Authors","OFL 1.1","https://github.com/yangheeryu/Dongle"]],"이 앱은 국립국악원의 공식 제품이 아니에요."],["명곡 녹음",[["비발디 봄","존 해리슨(바이올린)과 위치타 주립대 실내악단","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_1_Spring_mvt_1_Allegro_-_John_Harrison_violin.oga"],["비발디 겨울","미국 공군 군악대 현악 합주단","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_4_Winter_Air_Force_Strings_-_United_States_Air_Force_Band.mp3"],["바흐 G선상의 아리아","미국 공군 군악대 현악 합주단","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Air_-_Air_Force_Strings_-_United_States_Air_Force_Band.mp3"],["바흐 첼로 모음곡 1번","크리스(위키미디어 이용자 Fopseh)","CC0","https://commons.wikimedia.org/wiki/File:Bach_Cello_Suite_1_Prelude_%28BWV_1007%29_Played_by_Chris.ogg"],["바흐 토카타와 푸가","아슈타르 무아라(파이프 오르간)","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Toccata_et_Fugue_BWV565.ogg"],["모차르트 작은별 변주곡","안드리 본다렌코(피아노)","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Mozart_Ah_vous_dirai-je%2C_Maman.ogg"],["모차르트 피가로의 결혼 서곡","무소펜 교향악단","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Mozart_-_Le_nozze_di_Figaro%2C_K492_-_Overture_%28Musopen_Symphony%29.flac"],["모차르트 아이네 클라이네 나흐트무지크","어드벤트 실내 관현악단","CC BY-SA 2.0","https://commons.wikimedia.org/wiki/File:Mozart_-_Eine_kleine_Nachtmusik_-_1._Allegro.ogg"],["베토벤 영웅 교향곡","무소펜 교향악단","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Beethoven_-_Symphony_No._3_in_E_flat_major%2C_Op._55_%27Eroica%27_-_I._Allegro_con_brio_%28Musopen_Symphony%29.flac"],["베토벤 에그몬트 서곡","무소펜 교향악단","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Beethoven_-_Egmont_Overture%2C_Op._84_%28Musopen_Symphony%29.flac"],["로시니 윌리엄 텔 서곡","미국 해병대 군악대, 티머시 폴리 지휘","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Gioachino_Rossini%2C_William_Tell_Overture_%28military_band_version%2C_2000%29.ogg"],["쇼팽 강아지 왈츠","올가 구레비치(피아노)","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Chopin_-_Waltz_No._6_in_D-flat_major%2C_Op._64%2C_No._1_%27Minute%27_%28Olga_Gurevich%29.flac"],["쇼팽 빗방울 전주곡","eldüendesüarez(피아노)","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Chopin_-_Prelude_in_D-flat_Op-28_No-15_%28Raindrop%29_%28Piano_Performance_by_eld%C3%BCendes%C3%BCarez%29.wav"],["슈만 트로이메라이","무소펜에 실린 피아노 연주(연주자 이름은 적혀 있지 않음)","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Robert_Schumann_-_scenes_from_childhood%2C_op._15_-_vii._dreaming.ogg"],["멘델스존 핑갈의 동굴","무소펜 교향악단","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Mendelssohn_-_Hebrides_Overture%2C_Op._26_%28Musopen_Symphony%29.flac"],["드뷔시 달빛","라우렌스 후드하르트(피아노)","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Clair_de_lune_%28Claude_Debussy%29_Suite_bergamasque.ogg"],["브람스 헝가리 무곡 1번","미국 공군 군악대 현악 합주단","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Hungarian_Dance_No._1_-_Strolling_Strings_-_United_States_Air_Force_Band.mp3"],["브람스 헝가리 무곡 5번","풀다 교향악단, 지몬 신들러 지휘","EFF 공개 오디오 라이선스","https://commons.wikimedia.org/wiki/File:Johannes_Brahms_-_Ungarischer_Tanz_5_g-moll.ogg"],["요한 슈트라우스 아름답고 푸른 도나우","미국 해병대 군악대","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:%22An_der_sch%C3%B6nen%2C_blauen_Donau%22_performed_by_the_U.S._Marine_Band.flac"],["비제 카르멘 전주곡","무소펜에 실린 관현악 연주","CC0","https://commons.wikimedia.org/wiki/File:Carmen_-_Prelude_to_Act_1.ogg"],["비제 투우사의 노래","무소펜에 실린 오페라 녹음","CC0","https://commons.wikimedia.org/wiki/File:Bizet_-_Carmen_-_Toreador_Song_%28French%2C_Musopen%29.ogg"],["생상스 백조","시애틀 청소년 교향악단, 빌렘 소콜 지휘","CC BY-SA 2.0","https://commons.wikimedia.org/wiki/File:Camille_Saint-Sa%C3%ABns_-_The_Carnival_of_the_Animals.ogg"],["생상스 코끼리","시애틀 청소년 교향악단, 빌렘 소콜 지휘","CC BY-SA 2.0","https://commons.wikimedia.org/wiki/File:Camille_Saint-Sa%C3%ABns_-_The_Carnival_of_the_Animals.ogg"],["차이콥스키 러시아 춤","필립 밀먼 지휘","CC BY 3.0","https://commons.wikimedia.org/wiki/File:Tchaikovsky_-_Nutcracker_Suite_-_Russian_Dance_-_Philip_Milman_-_Lud_and_Schlatts_Musical_Emporium.wav"],["그리그 아침의 기분","무소펜 교향악단","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Grieg_-_Peer_Gynt_Suite_No._1%2C_Op._46_-_I._Morning_Mood_%28Musopen_Symphony%29.flac"],["그리그 산왕의 궁전에서","무소펜 교향악단","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Grieg_-_Peer_Gynt_Suite_No._1%2C_Op._46_-_IV._In_the_Hall_of_the_Mountain_King_%28Musopen_Symphony%29.flac"],["림스키코르사코프 왕벌의 비행","미국 공군 군악대 현악 합주단","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Flight_of_the_Bumblebee_-_Strolling_Strings_-_United_States_Air_Force_Band.mp3"],["우리 음악 경기 아리랑","한국저작권위원회 공유마당","CC BY 4.0","https://commons.wikimedia.org/wiki/File:Gyeonggi_Arirang.wav"],["우리 음악 밀양 아리랑","한국저작권위원회 공유마당","CC BY 4.0","https://commons.wikimedia.org/wiki/File:Miryang_Arirang.wav"],["우리 음악 진도 아리랑","한국저작권위원회 공유마당","CC BY 4.0","https://commons.wikimedia.org/wiki/File:Jindo_Arirang.wav"],["우리 음악 강원도 아리랑","한국저작권위원회 공유마당","CC BY 4.0","https://commons.wikimedia.org/wiki/File:Gangwondo_Arirang.wav"],["우리 음악 강강술래","한국저작권위원회 공유마당","CC BY 4.0","https://commons.wikimedia.org/wiki/File:Ganggangsullae.wav"],["우리 음악 군밤 타령","한국저작권위원회 공유마당","CC BY 4.0","https://commons.wikimedia.org/wiki/File:Gunbam_Taryeong.wav"],["우리 음악 도라지 타령","한국저작권위원회 공유마당","CC BY 4.0","https://commons.wikimedia.org/wiki/File:Doraji_Taryeong.wav"]],"곡의 한 부분을 잘라 이어 붙이고, 한 줄 소리(모노)로 바꾸고 크기를 고르게 했어요. 고친 녹음도 처음 녹음과 같은 조건을 따라요. 연주한 분과 단체가 이 앱을 추천하거나 보증한 것은 아니에요."],["음악가 초상",[["비발디 초상","그린 사람 모름","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Vivaldi.jpg"],["바흐 초상","엘리아스 고틀로프 하우스만 그림","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg"],["모차르트 초상","바르바라 크라프트 그림","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Wolfgang-amadeus-mozart_1.jpg"],["베토벤 초상","요제프 카를 슈틸러 그림","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Beethoven.jpg"],["로시니 초상","빈첸초 카무치니 그림","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Rossini-portrait-0.jpg"],["쇼팽 초상","루이오귀스트 비송 사진","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Frederic_Chopin_photo.jpeg"],["슈만 초상","요제프 크리후버 그림","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Robert_Schumann_1839.jpg"],["멘델스존 초상","제임스 워런 차일드 그림","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Mendelssohn_Bartholdy.jpg"],["브람스 초상","C. 브라슈 사진","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:JohannesBrahms.jpg"],["요한 슈트라우스 초상","프리츠 루크하르트 사진","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Johann_Strauss_II_%283%29.jpg"],["비제 초상","에티엔 카르자 사진","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Georges_bizet.jpg"],["생상스 초상","나다르 사진","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Saintsaens.jpg"],["차이콥스키 초상","에밀 로이틀링거 사진","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Tchaikovsky_by_Reutlinger_%28cropped%29.jpg"],["그리그 초상","엘리엇 앤드 프라이 사진","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Edvard_Grieg_%281888%29_by_Elliot_and_Fry_-_02.jpg"],["림스키코르사코프 초상","찍은 사람 이름을 읽을 수 없음","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:1905_Nikolai_Rimsky-Korsakov_%28cropped%29.jpg"],["드뷔시 초상","나다르 사진","퍼블릭 도메인","https://commons.wikimedia.org/wiki/File:Claude_Debussy_ca_1908%2C_foto_av_F%C3%A9lix_Nadar.jpg"]],"크기를 줄였어요. 저작권 보호 기간이 지난 그림과 사진이에요."],["사용 조건 글",[["OFL 1.1","Bravura 악보 글꼴","ofl-bravura.txt"],["CC BY 3.0","Salamander 피아노 소리, 명곡 녹음 1곡","cc-by-3.0.txt"],["CC0 1.0","VSCO 2 악기 소리, Mutopia 악보, 명곡 녹음 3곡","cc0-1.0.txt"],["CC BY 4.0","우리 민요 녹음 7곡","cc-by-4.0.txt"],["CC BY-SA 4.0","명곡 녹음 3곡","cc-by-sa-4.0.txt"],["CC BY-SA 2.0","명곡 녹음 3곡","cc-by-sa-2.0.txt"],["공공누리 제1유형","국립국악원 우리 악기 소리","kogl-1.txt"],["OFL 1.1","동글 글꼴","ofl-dongle.txt"]],"만든 곳이 쓴 글이라 거의 영어예요. 인터넷 없이도 볼 수 있어요."]]};
 /* 출처 화면 끝 */
 function goBack(){ if (CR.back()) return;
   if(document.querySelector('.splash'))return;
