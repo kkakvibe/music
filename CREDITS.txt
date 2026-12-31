@@ -15,6 +15,16 @@
   이 앱은 국립국악원의 공식 제품이 아니에요.
 - 클래식 가락: 비창 3악장과 엘리제를 위하여는 Mutopia Project의 CC0 악보를 보고 조와 길이를 줄여 새로 편곡했어요.
   터키 행진곡(모차르트)과 캉캉(오펜바흐)도 원곡 가락을 줄여 편곡했어요. 북과 베이스 반주는 앱에서 만든 소리예요.
+  아래 10곡은 저작권이 끝난 원곡이고, 공개 악보를 보고 조와 길이, 빠르기를 바꾸고 줄여 새로 편곡했어요. 빠른 음 일부는 앱이 대신 연주해요.
+  캐논(파헬벨) — Michael Fischer v. Mollard의 악보, Mutopia Project, CC BY 4.0
+  사계 가운데 봄(비발디) — Mutopia Project의 악보, CC BY-SA 4.0
+  투우사의 노래(비제, 카르멘 전주곡) — Alex O'S의 악보, Mutopia Project, CC BY-SA 4.0
+  운명 교향곡(베토벤) — Mutopia Project의 악보
+  미뉴에트 사장조(페촐트) — Allen Garvin의 악보, Mutopia Project, CC0
+  헝가리 무곡 5번(브람스), 백조의 호수(차이콥스키), 왕벌의 비행(림스키코르사코프) — musetrainer/library의 공개 악보 (https://github.com/musetrainer/library)
+  윌리엄 텔 서곡(로시니) — Nottingham Music Database (https://github.com/jukedeck/nottingham-dataset)
+  라데츠키 행진곡(요한 슈트라우스 1세) — OpenEWLD 악보, adamborecki/duets (https://github.com/adamborecki/duets), MIT
+  북과 베이스 반주는 새로 붙였어요.
 - 명곡 녹음 34곡 (위키미디어 공용): 한 부분을 잘라 이어 붙이고 모노로 바꾸고 크기를 고르게 했어요. 고친 녹음도 처음과 같은 조건을 따라요.
   봄 — 존 해리슨(바이올린)과 위치타 주립대 실내악단 — CC BY-SA 4.0 — File:Vivaldi - Four Seasons 1 Spring mvt 1 Allegro - John Harrison violin.oga
   겨울 — 미국 공군 군악대 현악 합주단 — 퍼블릭 도메인 — File:Vivaldi - Four Seasons 4 Winter Air Force Strings - United States Air Force Band.mp3
